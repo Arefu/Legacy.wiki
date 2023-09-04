@@ -529,5 +529,4 @@ ROM:080E4029                 DCB "West City Antiquities",0
 ROM:080E403F                 DCB "West City Apartments A",0
 ROM:080E4056                 DCB "West City Apartments B",0
 ROM:080E406D                 DCB "West City Highway",0
-ROM:080E407F                 DCB "Yunzabit Heights",0
-```
+ROM:080E407F                 DCB "Yunzabit Heights",0```
