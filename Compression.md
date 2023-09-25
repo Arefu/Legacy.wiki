@@ -3,6 +3,9 @@
 I suspect this game uses either a baase or fork of JCALG1.
 
 There are numerous instances of the 'header' of the format, `434A` in the ROM.
+Also, when attempting to read certain data in the rom it appears that code at 0x03000000 starts unpacking with JCALG.
+
+
 
 This is based on previous research done by various members on the RomHacking forum
 https://www.romhacking.net/forum/index.php?topic=36943.0
