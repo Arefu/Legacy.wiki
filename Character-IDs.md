@@ -1,11 +1,5 @@
 Below is a list of all Character IDs that I have found in the game that have matching character sprites, if there are any numbers missing you should assume they are corrupt or don't produce a legible image. 
 
-0x00 - Special
->This ID will present it as an information box rather then a character dialog box.
-
-0x02 - Gohan
->![Gohan](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/02.png?token=AKoOHlp0FYzUjKeIHBOcQwRn3h5hUymdks5cOvAkwA%3D%3D)
-
 0x03 - Piccolo
 >![Piccolo](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/03.png?token=AKoOHip5NNop523LL43H8KxUTumdf16Pks5cOvCMwA%3D%3D)
 
@@ -341,3 +335,7 @@ Below is a list of all Character IDs that I have found in the game that have mat
 
 0x72 - Yamcha
 >![Yamcha](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/72.png?token=AKoOHh6RNSAeqFxWkw3AePAmH-r6b9BXks5cOx0-wA%3D%3D)
+
+Some of these may be incorrect as this is 5 year old knowledge, however, a fair amount of the uncompressed [String Boxes](https://github.com/Arefu/Legacy/wiki/ROM-String-Information) in the ROM are usually prefixed by one or two bytes that coincide with the number of the sprite of the person talking to it. 
+
+I am yet to work out how/why some don't have them.
