@@ -1,5 +1,3 @@
-## Arena / Quest String Information
-
 I am calling this part of the ROM where all the text boxes for characters are laid out in the ROM. All offsets will be adjusted by 0x80000000 to accommodate the fact that the GBA loads ROMs at this space in memory.
 
 Chronologically the story strings starts at 0x83B81AC (On Disk 0x3B81AC), it is prefixed by "The End" of the game chronologically which is a bit odd, but that could be a quirk of the packing. It appears the first logically packed string is 0x83B5FB4. 
