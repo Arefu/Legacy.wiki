@@ -1,16 +1,83 @@
-Below is a list of all Character IDs that I have found in the game that have matching character sprites, if there are any numbers missing you should assume they are corrupt or don't produce a legible image. 
+Throughout the game it seems whenever a specific Character,NPC,Enemy,Etc are referenced they are done so using the following character IDs.
 
-0x03 - Piccolo
->![Piccolo](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/03.png?token=AKoOHip5NNop523LL43H8KxUTumdf16Pks5cOvCMwA%3D%3D)
+There are broken sprites associated with some for the text dialog boxes, but I suspect this is more a ROM pallet glitch then explicitly coded sprites.
 
-0x04 - Vegeta
->![Vegeta](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/04.png?token=AKoOHi9dduZ9l2IHJ5g4lcuK-u5h21eDks5cOvDKwA%3D%3D)
 
-0x05 - Trunks
->![Trunks](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/05.png?token=AKoOHivzQHHRJDvfddzfQzycVVVPmgMIks5cOvDgwA%3D%3D)
+## Character Sprites
 
-0x06 - Goku
->![Goku](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/06.png?token=AKoOHjh0KrcAZ4vmp3520iW0eVpY77YJks5cOvEIwA%3D%3D)
+These sprites appear in Dialog Boxes, Scouter Entries, and a few other places. They are named as they would be using the in game scouter.
+
+
+ Character ID | Character Name | Character Image 
+---|---|---
+0x2|Young Gohan|![Young Gohan](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/3C.png)
+0x3|Piccolo|![Piccolo](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/03.png)
+0x4|Vegeta|![Vegeta](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/04.png)
+0x5|Young Trunks|![Young Trunks](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/05.png)
+0x1A|Goku|![Goku](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/06.png)
+0x1A, 0x1B|Android 16|![Android 16](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/1A.png) ![Android 16 Head](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/1B.png)
+0x1C|Android 17|![Android 17](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/1C.png)
+0x1D|Android 18|![Android 18]()
+0x1E|Android 19|![Android 19]()
+0x1F, 0x20|Android 20|![Android 20]()
+0x21, 0x22|Human
+0x23
+0x24
+0x25
+0x26
+0x27
+0x28
+0x29, 0x44, 0x4A, 0x4B, 0x4C, 0x4D, 0x4E
+0x2A
+0x2B
+0x2C
+0x2D
+0x2E
+0x2F
+0x30
+0x31
+0x32
+0x33
+0x34
+0x35
+0x36, 0x37
+0x38
+0x39
+0x3B
+0x3F
+0x40
+0x41
+0x42
+0x43
+0x45
+0x46
+0x47
+0x48
+0x49
+0x4F
+0x50
+0x51
+0x52
+0x53
+0x54
+0x55
+0x57
+0x58
+0x59
+0x5A
+0x5B
+0x5C
+0x5F
+0x60
+0x61
+0x62
+0x65
+0x68
+0x6A
+0x6C, 0x6D, 0xDE, 0xDF, 0x70
+0x71
+0x72
+
 
 0x07 - Hercule
 >![Hercule](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/07.png?token=AKoOHkhBcnisDCCNjU557Jv5EtaweYCFks5cOvEhwA%3D%3D)
@@ -70,13 +137,13 @@ Below is a list of all Character IDs that I have found in the game that have mat
 >![Broken Vegeta](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/19.png?token=AKoOHh5ESTFXtHWmOGosSxW4Jzjx7TIaks5cOxzawA%3D%3D)
 
 0x1A - Android 16
->![Android 16](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/1A.png?token=AKoOHvuURVgR_uqSCGQPUw39uuKqc3Naks5cOxzawA%3D%3D)
+>![Android 16](?token=AKoOHvuURVgR_uqSCGQPUw39uuKqc3Naks5cOxzawA%3D%3D)
 
 0x1B - Android 16
->![Android 16](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/1B.png?token=AKoOHqV7-b_XW7kWu3tKQhqU9ac7jODIks5cOxzcwA%3D%3D)
+>![Android 16](?token=AKoOHqV7-b_XW7kWu3tKQhqU9ac7jODIks5cOxzcwA%3D%3D)
 
 0x1C - Android 17
->![Android 17](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/1C.png?token=AKoOHpsucVr6BN6f37651fQ6b_9oyqztks5cOxzewA%3D%3D)
+>![Android 17](?token=AKoOHpsucVr6BN6f37651fQ6b_9oyqztks5cOxzewA%3D%3D)
 
 0x1D - Android 18
 >![Android 18](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/1D.png?token=AKoOHmuRlhkUqwmBKFlEkQhdgMC2k68aks5cOxzewA%3D%3D)
@@ -91,7 +158,7 @@ Below is a list of all Character IDs that I have found in the game that have mat
 >![Android 20](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/20.png?token=AKoOHlC8w1hw8ze16x4xLs7XPrgRP99Jks5cOxzhwA%3D%3D)
 
 0x21 - Boy
->![Boy](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/21.png?token=AKoOHnRmzvqz-ZBqp4gEK_zHbelAr10kks5cOxzhwA%3D%3D)
+>![Boy](?token=AKoOHnRmzvqz-ZBqp4gEK_zHbelAr10kks5cOxzhwA%3D%3D)
 
 0x22 - Boy
 >![Boy](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/22.png?token=AKoOHo5_p0dUHQtOHb0TuYDuWACM6zXuks5cOxziwA%3D%3D)
@@ -172,7 +239,7 @@ Below is a list of all Character IDs that I have found in the game that have mat
 >![Gohan](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/3B.png?token=AKoOHieJ1VAE4bA-lux2w3RFU_vKqWgoks5cOxz6wA%3D%3D)
 
 0x3C - Gohan
->![Gohan](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/3C.png?token=AKoOHq_i3-Vxnq8t8vSFKfEijW_X37ZJks5cOxz7wA%3D%3D)
+>![Gohan]()
 
 0x3D - Gohan
 >![Gohan](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/3D.png?token=AKoOHhDk2OQSUzofkR4QAqsJknqjSlLGks5cOxz8wA%3D%3D)
