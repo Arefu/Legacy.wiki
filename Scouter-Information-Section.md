@@ -1,5 +1,3 @@
-## Scouter Information Section
-
 *Start*: `0x86F8E40`
 
 The scouter information starts entirely here, it is prefixed by a "table of contents" as I like to call it.
