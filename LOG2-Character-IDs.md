@@ -59,5 +59,5 @@ This does not relate to 'you' as the player, mearly the way you intereact with t
 0x71|Yajirobe|![Yajarobi](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/71.png)
 0x72|Yamcha|![Yamcha](https://raw.githubusercontent.com/Arefu/DBZLOG2/master/Character%20IDs/72.png)
 
-[^*]: Missing Scouter Entry
+*: *Missing Scouter Entry* - The game does not have a scouter entry for this, do not rely on the scouter detecting the correct person if this ID is used.
 
