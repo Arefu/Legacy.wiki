@@ -4,6 +4,7 @@ Soon™
 ## [The Legacy of Goku II](https://github.com/Arefu/Legacy/wiki/The-Legacy-of-Goku-II)
 * [Arena String Information](https://github.com/Arefu/Legacy/wiki/Arena-String-Information)
 * [Scouter String Information](https://github.com/Arefu/Legacy/wiki/Scouter-Information-Section)
+* [NPC Character IDs](https://github.com/Arefu/Legacy/wiki/LOG2-Character-IDs)
 
 ## [Buu's Fury](https://github.com/Arefu/Legacy/wiki/Buus-Furry)
 Soon™
