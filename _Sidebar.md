@@ -5,7 +5,7 @@ Soon™
 * [Arena String Information](https://github.com/Arefu/Legacy/wiki/LOG2-Arena-String-Information)
 * [Scouter String Information](https://github.com/Arefu/Legacy/wiki/LOG2-Scouter-Information-Section)
 * [NPC Character IDs](https://github.com/Arefu/Legacy/wiki/LOG2-Character-IDs)
-* [Language Table](https://github.com/Arefu/Legacy/wiki/LOG2-Language-Table.md)
+* [Language Table](https://github.com/Arefu/Legacy/wiki/LOG2-Language-Table)
 ## [Buu's Fury](https://github.com/Arefu/Legacy/wiki/Buus-Furry)
 Soon™
 
