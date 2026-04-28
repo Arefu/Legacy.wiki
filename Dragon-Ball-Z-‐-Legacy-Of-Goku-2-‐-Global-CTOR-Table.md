@@ -22,4 +22,4 @@ For simplicity, the resultant values are:
 0x080234BD, 0x080234CD, 0x080234E9, 0x080234F9, 0x0802351D, 0x08023539
 ```
 
-The functions are all in `Thumb Mode` so they appear like they are +1 byte into the function, however this is a byproduct of how the CPU exposes functions.
+The functions are all in `Thumb Mode` so they appear like they are +1 byte into the function, however this is a byproduct of how the CPU exposes functions. You will know if you've got the correct functions as most have preceding static values either in IWRAM or the ROM itself.
