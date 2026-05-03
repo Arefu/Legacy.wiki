@@ -4,4 +4,4 @@ This is obviously done on purpose to alter the desired values, this table is my 
 It should be assumed anything not in the `0x08` range is either in not located within the ROM. You can use mGBA's memory viewer to confirm these yourself.
 | ADdress | Name | Allowed Value Range |
 | ------------ | ------------------- | ------------------- |
-| `0x03000E90` | `g_ActiveCharacterId` | 1 = Piccolo, 2 = Vegeta 3 = Trunks , 4 = Goku, 5 = Hercule |
+| `0x03000E90` | `g_ActiveCharacterId` | 0 = Gohan, 1 = Piccolo, 2 = Vegeta 3 = Trunks , 4 = Goku, 5 = Hercule |
