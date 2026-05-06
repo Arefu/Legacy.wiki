@@ -1,4 +1,4 @@
-As-per [GBATEK](https://problemkaputt.de/gbatek.htm) Documentation, the `rom_start` function is located at `0x080000C0`, this is the first instruction located within the ROM starting at the in-memory address of `0x08000000`. This function is responsible for dumping the [JCALG](https://github.com/Arefu/Legacy/blob/master/ROM%20Code/String_DASM.asm) Decompression Method into IWRAM (On-Chip RAM) to allow the Assets of the ROM to be decompressed using the faster RAM.
+As-per [GBATEK](https://problemkaputt.de/gbatek.htm) Documentation, the `rom_start` function is located at `0x080000C0`, this is the first instruction located within the ROM starting at the in-memory address of `0x08000000`. This function is responsible for dumping the [JCALG](https://github.com/Arefu/Legacy/wiki/ROM-Data-Compression) Decompression Method into IWRAM (On-Chip RAM) to allow the Assets of the ROM to be decompressed using the faster RAM.
 
 ```cpp
 int rom_start()

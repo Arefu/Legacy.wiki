@@ -8,3 +8,8 @@ Dragon Ball Z - The Legacy of Goku II (U)(TrashMan)
 ```
 
 If you use files with any other hash it might not work the same way or at all. So take your own gamble.
+
+
+***
+
+You can use the following [IDA Database](https://github.com/Arefu/Legacy/blob/master/1085%20-%20Dragon%20Ball%20Z%20-%20The%20Legacy%20of%20Goku%20II%20(U)(TrashMan).gba.i64) for the most comprehensive information about the game's structure, it will outpace any documents here as it is bound to change much faster than I can write about what I have found inside it.

@@ -1,11 +1,14 @@
 ## [The Legacy of Goku](https://github.com/Arefu/Legacy/wiki/The-Legacy-of-Goku)
 Soon™
 
-## [The Legacy of Goku II](https://github.com/Arefu/Legacy/wiki/The-Legacy-of-Goku-II)
+## [The Legacy of Goku II](https://github.com/Arefu/Legacy/wiki/Dragon-Ball-Z-%E2%80%90-The-Legacy-of-Goku-II-Wiki)
+* [ROM Start](https://github.com/Arefu/Legacy/wiki/Dragon-Ball-Z-%E2%80%90-Legacy-Of-Goku-2-%E2%80%90-ROM_START)
+* [Constructor Table](https://github.com/Arefu/Legacy/wiki/Dragon-Ball-Z-%E2%80%90-Legacy-Of-Goku-2-%E2%80%90-Global-CTOR-Table)
 * [Arena String Information](https://github.com/Arefu/Legacy/wiki/LOG2-Arena-String-Information)
 * [Scouter String Information](https://github.com/Arefu/Legacy/wiki/LOG2-Scouter-Information-Section)
 * [NPC Character IDs](https://github.com/Arefu/Legacy/wiki/LOG2-Character-IDs)
 * [Language Table](https://github.com/Arefu/Legacy/wiki/LOG2-Language-Table)
+* [Memory Layout](https://github.com/Arefu/Legacy/wiki/Memory-Structures)
 ## [Buu's Fury](https://github.com/Arefu/Legacy/wiki/Buus-Furry)
 Soon™
 
