@@ -24,7 +24,7 @@ For simplicity, the resultant values are:
 
 The functions are all in `Thumb Mode` so they appear like they are +1 byte into the function, however this is a byproduct of how the CPU exposes functions. You will know if you've got the correct functions as most have preceding static values either in IWRAM or the ROM itself.
 
-The following three entries after this long table are also function pointers, they helpfully also resolve to further constructors. Their values are
+The following three entries after this long table are also function pointers, but are not apart of the same list, they appear to be their own entry. Helpfully, they also resolve to further constructors. Their values are
 
 ```cpp
 -0x147, -0x12B, -0x11F
@@ -35,3 +35,7 @@ Resolving to:
 ```cpp
 0x08023548, 0x08023564, 0x08023570
 ```
+
+If you are confused about how I got here, you will note that each index has its own address, as a WORD, take that address, and do the arithmetic on it using the indexed value, and that is how you get the address. These functions do not do anything special, they are merely constructors to setup various game objects, some of which are 'game' related, others may be subsystems for GBA Hardware management. 
+
+More documentation will be added to relevant ones as they are documented internally. If you wish to review before this, use the IDA Database.
