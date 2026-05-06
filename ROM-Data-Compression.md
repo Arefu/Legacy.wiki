@@ -1,9 +1,5 @@
-This game uses [JCALG1](https://gist.github.com/wisk/e7deaacba9dbea812dc9b9753f7d8ebe) (Thanks Wisk & Alex O). The library and more information can be also found on [Jeremy Collake's](https://github.com/jeremycollake/jcalg1) GitHub, apparently Jeffery Lim or Adam Leggett have connections.
+This game uses [JCALG1](https://gist.github.com/wisk/e7deaacba9dbea812dc9b9753f7d8ebe) (Thanks Wisk & Alex O). The library and more information can be also found on [Jeremy Collake's](https://github.com/jeremycollake/jcalg1) GitHub, the original library is written by [Jeremy Collake](https://bitsum.com/portfolio/jcalg1/). Quite some time ago.
 
-This is based on previous research done by various members on the RomHacking forum
-https://www.romhacking.net/forum/index.php?topic=36943.0
+This is based on previous research done by various members on the [RomHacking Forum](https://www.romhacking.net/forum/index.php?topic=36943.0). My research tells me that `rom_start` does a [DMA](https://problemkaputt.de/gbatek-gba-dma-transfers.htm) copy of a block of code from the ROM into IWRAM to facilitate on-the-fly decompression. You can look at game specific pages for how this works per-asset or review the IDA Database for the particular game for a coded example. The code gets copied to 0x03000000, I have called it [jcalg1_dasm](https://github.com/Arefu/DBZLOG2/blob/master/ROM%20Code/String_DASM.asm).
 
-
-Also, when attempting to read certain data in the rom it appears that code at 0x03000000 starts unpacking with [JCALG](https://github.com/Arefu/DBZLOG2/blob/master/ROM%20Code/String_DASM.asm).
-
-However, I am yet to work out what handles the sprites, let alone sound but I suspect much of it is compressed the same way.
+If you want specific information about compressed assets, refer to the Game's Page for it, as information per game may be different, or caveats might noted.
