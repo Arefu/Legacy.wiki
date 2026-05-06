@@ -8,6 +8,7 @@ Soon™
 * [Scouter String Information](https://github.com/Arefu/Legacy/wiki/LOG2-Scouter-Information-Section)
 * [NPC Character IDs](https://github.com/Arefu/Legacy/wiki/LOG2-Character-IDs)
 * [Language Table](https://github.com/Arefu/Legacy/wiki/LOG2-Language-Table)
+* [Memory Layout](https://github.com/Arefu/Legacy/wiki/Memory-Structures)
 ## [Buu's Fury](https://github.com/Arefu/Legacy/wiki/Buus-Furry)
 Soon™
 
