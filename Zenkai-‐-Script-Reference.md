@@ -1,5 +1,3 @@
-# Script Reference
-
 Some functions may not exist across all supported games — improvements and deprecations were made between titles. 
 Check individual pages for game-specific notes before use.
 
