@@ -1,7 +1,7 @@
 ## General Information
 * [Legacy]()
 * [Zenkai](https://github.com/Arefu/Legacy/wiki/Zenkai-%E2%80%90-Script-Reference)
-* [Scouter]()
+* [Scouter](https://github.com/Arefu/Legacy/wiki/Scouter-%E2%80%90-Program-Reference)
 * [Gero]()
 
 ## [The Legacy of Goku](https://github.com/Arefu/Legacy/wiki/The-Legacy-of-Goku)
