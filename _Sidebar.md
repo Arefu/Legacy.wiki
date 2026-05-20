@@ -1,6 +1,6 @@
 ## General Information
-* [Legacy]()
-* [Scouter](https://github.com/Arefu/Legacy/wiki/DBZ%20Kit-%E2%80%90-Program-Reference)
+* [Legacy]((https://github.com/Arefu/Legacy/wiki/)
+* [Scouter](https://github.com/Arefu/Legacy/wiki/DBZKit-%E2%80%90-Program-Reference)
 * [Zenkai](https://github.com/Arefu/Legacy/wiki/Zenkai-%E2%80%90-Script-Reference)
 
 * [Gero]()
