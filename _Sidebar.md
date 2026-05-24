@@ -18,7 +18,7 @@ Soon™
 - [NPC Character IDs](https://github.com/Arefu/Legacy/wiki/LOG2-Character-IDs)
 - [Language Table](https://github.com/Arefu/Legacy/wiki/LOG2-Language-Table)
 - [Graphics Table](https://github.com/Arefu/Legacy/wiki/Dragon-Ball-Z-%E2%80%90-Legacy-Of-Goku-2-%E2%80%90-Graphic-Tables)
-- [Graphics](DBZLOG2/Dragon-Ball-Z-‐-Legacy-Of-Goku-2-‐-Graphics)
+- [Graphics](https://github.com/Arefu/Legacy/wiki/Dragon-Ball-Z-%E2%80%90-Legacy-Of-Goku-2-%E2%80%90-Graphics)
 - [Audio Information](https://github.com/Arefu/Legacy/wiki/Dragon-Ball-Z-%E2%80%90-Legacy-Of-Goku-2-%E2%80%90-Audio-Information)
 - [Memory Layout](https://github.com/Arefu/Legacy/wiki/Memory-Structures)
 
