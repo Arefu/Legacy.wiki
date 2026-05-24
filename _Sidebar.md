@@ -1,8 +1,8 @@
 ## General Information
 
-- [Legacy]()
+- [DBZKit](https://github.com/Arefu/Legacy/wiki/DBZKit-%E2%80%90-Program-Reference)
+- [Legacy](https://github.com/Arefu/Legacy/wiki/)
 - [Zenkai](https://github.com/Arefu/Legacy/wiki/Zenkai-%E2%80%90-Script-Reference)
-- [Scouter]()
 - [Gero]()
 
 ## [The Legacy of Goku](https://github.com/Arefu/Legacy/wiki/The-Legacy-of-Goku)
@@ -19,6 +19,7 @@ Soon™
 - [Language Table](https://github.com/Arefu/Legacy/wiki/LOG2-Language-Table)
 - [Graphics Table](https://github.com/Arefu/Legacy/wiki/Dragon-Ball-Z-%E2%80%90-Legacy-Of-Goku-2-%E2%80%90-Graphic-Tables)
 - [Graphics](DBZLOG2/Dragon-Ball-Z-‐-Legacy-Of-Goku-2-‐-Graphics)
+- [Audio Information](https://github.com/Arefu/Legacy/wiki/Dragon-Ball-Z-%E2%80%90-Legacy-Of-Goku-2-%E2%80%90-Audio-Information)
 - [Memory Layout](https://github.com/Arefu/Legacy/wiki/Memory-Structures)
 
 ## [Buu's Fury](https://github.com/Arefu/Legacy/wiki/Buus-Furry)
