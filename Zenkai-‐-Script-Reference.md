@@ -1,7 +1,7 @@
 Some functions may not exist across all supported games — improvements and deprecations were made between titles.
 Check individual pages for game-specific notes before use.
 
-For help reading existing scripts from the ROM and decoding them back into these function names, see [Example Scripts](Zenkai/Zenkai-Example-Scripts.md).
+For help reading existing scripts from the ROM and decoding them back into these function names, see [Example Scripts](https://github.com/Arefu/Legacy/wiki/Zenkai-Example-Scripts/_edit).
 
 ## Node Types
 
