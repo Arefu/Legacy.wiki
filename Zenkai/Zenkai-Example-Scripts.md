@@ -40,3 +40,30 @@ A world transition sequence. Pushes the destination map arguments onto the stack
 | `0x00, 0x17`                                | PushByte           | `23`                                                              | Raw byte, no encoding                                                                                                                                                        |
 | `0x02, 0x31`                                | Step(0x31)         | [PlayMusic](../opcodes/audio/play-music.md)                       | Pops `23` — starts music track 23                                                                                                                                            |
 | `0x11, 0, 0, 0`                             | —                  | Terminator                                                        | Standard script end marker                                                                                                                                                   |
+
+## Intro Sequence Script #2
+
+**ROM Address:** `0x083B831B`
+
+> Raw bytes:
+> `0, 2, 2, 0x18, 0, 0x78, 2, 0x2A, 0x1D, 2, 6, 0xC, 2, 0x62, 0, 3, 2, 0x46, 0x1D, 5, 2, 2, 2, 0x83, 0x10, 0x8A, 0x30, 2, 0x27, 0, 0x78, 2, 0x2B, 0x11, 0, 0, 0`
+
+A level up transition sequence. Disables a display layer, fades to white, sets the specified character to level 6, then warps to zone 1 area 1.
+
+### Decode
+
+| Bytes                                       | Node               | Resolves To                                                        | Notes                                                                                                                                                                       |
+| ------------------------------------------- | ------------------ | ------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `0x00, 0x02`                                | PushByte           | `2`                                                                | Raw byte, no encoding                                                                                                                                                       |
+| `0x02, 0x18`                                | Step(0x18)         | [DisableLayer](../opcodes/visual/disable-layer.md)                 | Pops `2` — disables display layer 2                                                                                                                                         |
+| `0x00, 0x78`                                | PushByte           | `120`                                                              | Raw byte, no encoding                                                                                                                                                       |
+| `0x02, 0x2A`                                | Step(0x2A)         | [FadeToWhite](../opcodes/visual/fade-to-white.md)                  | Pops `120` — fades to white over 120 frames                                                                                                                                 |
+| `0x1D, 2, 6, 0x0C`                          | PushMultiVarint(2) | `[3, 6]`                                                           | Pushes 2 [zigzag-encoded](https://en.wikipedia.org/wiki/Variable-length_quantity#Zigzag_encoding) varints — char index `3`, level `6`                                       |
+| `0x02, 0x62`                                | Step(0x62)         | [SetCharacterLevel](../opcodes/character/set-character-level.md)   | Pops `3` (char index), `6` (level)                                                                                                                                          |
+| `0x00, 0x03`                                | PushByte           | `3`                                                                | Raw byte, no encoding                                                                                                                                                       |
+| `0x02, 0x46`                                | Step(0x46)         | [SetActiveCharacter](../opcodes/character/set-active-character.md) | Pops `3` — sets character 3 as active                                                                                                                                       |
+| `0x1D, 5, 2, 2, 2, 0x83 0x10, 0x8A 0x30, 2` | PushMultiVarint(5) | `[1, 1, 1, 200, 664]`                                              | Pushes 5 [zigzag-encoded](https://en.wikipedia.org/wiki/Variable-length_quantity#Zigzag_encoding) varints — zone `1`, area `1`, variation `1`, spawn X `200`, spawn Y `664` |
+| `0x02, 0x27`                                | Step(0x27)         | [WarpToMapNoEntities](../opcodes/map/warp-to-map-no-entities.md)   | Pops all 5 stack values — warps to zone `1` area `1` at position `200, 664` with variation `1`                                                                              |
+| `0x00, 0x78`                                | PushByte           | `120`                                                              | Raw byte, no encoding                                                                                                                                                       |
+| `0x02, 0x2B`                                | Step(0x2B)         | [sub_8009B94](../opcodes/unknown/sub-8009B94.md)                   | Pops `120` — unknown, likely a fade or wait                                                                                                                                 |
+| `0x11, 0, 0, 0`                             | —                  | Terminator                                                         | Standard script end marker                                                                                                                                                  |
