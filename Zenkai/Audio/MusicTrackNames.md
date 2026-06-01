@@ -1,4 +1,4 @@
-#Dragon Bal Z - Legacy of Goku 2
+# Dragon Bal Z - Legacy of Goku 2
 | ID | Name |
 |---|---|
 | `0` | Race to the Island |
