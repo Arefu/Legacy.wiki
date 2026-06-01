@@ -24,7 +24,7 @@ High level game commands executed via the Step node.
 - [PlayAudio](audio/play-audio.md)
 - [PlayAudioBlocking](audio/play-audio-blocking.md)
 - [PlayAudioVolume](audio/play-audio-volume.md)
-- [PlayMusic](audio/play-music.md)
+- [PlayMusic](https://github.com/Arefu/Legacy/wiki/PlayMusic)
 - [StopAllAudio](audio/stop-all-audio.md)
 - [StopAudio](audio/stop-audio.md)
 - [StopMusic](audio/stop-music.md)
