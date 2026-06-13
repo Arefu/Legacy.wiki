@@ -29,6 +29,7 @@ Play music track [23](https://github.com/Arefu/Legacy/wiki/Dragon-Bal-Z-%E2%80%9
 
 From [Intro Sequence Script #1](https://github.com/Arefu/Legacy/wiki/Zenkai-Example-Scripts#intro-sequence-script-1):
 
+The index is 0x31 (49)
 ```cpp
 0x00, 0x17        // PushByte(23)
 0x02, 0x31        // Step → PlayMusic
