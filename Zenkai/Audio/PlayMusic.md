@@ -23,7 +23,7 @@ be replaced without fading out. To stop music without starting a new track use
 
 ## Examples
 
-Play music track 23 during a world transition:
+Play music track [23](https://github.com/Arefu/Legacy/wiki/Dragon-Bal-Z-%E2%80%90-Legacy-of-Goku-2-Music-Track-Names) during a world transition:
 
     PlayMusic(23)
 
