@@ -21,6 +21,7 @@ Soon™
 - [Graphics](https://github.com/Arefu/Legacy/wiki/Dragon-Ball-Z-%E2%80%90-Legacy-Of-Goku-2-%E2%80%90-Graphics)
 - [Audio Information](https://github.com/Arefu/Legacy/wiki/Dragon-Ball-Z-%E2%80%90-Legacy-Of-Goku-2-%E2%80%90-Audio-Information)
 - [Memory Layout](https://github.com/Arefu/Legacy/wiki/Memory-Structures)
+- [Map Entries](https://github.com/Arefu/Legacy/wiki/Dragon-Ball-Z--Legacy-of-Goku-2-Map-Entries)
 
 ## [Buu's Fury](https://github.com/Arefu/Legacy/wiki/Buus-Furry)
 
