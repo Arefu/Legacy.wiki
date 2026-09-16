@@ -1,0 +1,1003 @@
+[
+  {
+    "index": 0,
+    "name": "PushAccumulator",
+    "category": "stack",
+    "file": "Zenkai-Opcode-PushAccumulator.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 1,
+    "name": "PushGlobalVar0",
+    "category": "stack",
+    "file": "Zenkai-Opcode-PushGlobalVar0.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 2,
+    "name": "PushGlobalVar1",
+    "category": "stack",
+    "file": "Zenkai-Opcode-PushGlobalVar1.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 3,
+    "name": "PushGlobalVar2",
+    "category": "stack",
+    "file": "Zenkai-Opcode-PushGlobalVar2.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 4,
+    "name": "PushScriptArg0",
+    "category": "stack",
+    "file": "Zenkai-Opcode-PushScriptArg0.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 5,
+    "name": "PushScriptArg1",
+    "category": "stack",
+    "file": "Zenkai-Opcode-PushScriptArg1.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 6,
+    "name": "PushScriptArg2",
+    "category": "stack",
+    "file": "Zenkai-Opcode-PushScriptArg2.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 7,
+    "name": "PushScriptArg3",
+    "category": "stack",
+    "file": "Zenkai-Opcode-PushScriptArg3.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 8,
+    "name": "PushCurrentWorld",
+    "category": "map",
+    "file": "Zenkai-Opcode-PushCurrentWorld.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 9,
+    "name": "PushCurrentArea",
+    "category": "map",
+    "file": "Zenkai-Opcode-PushCurrentArea.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 10,
+    "name": "PushCurrentVariant",
+    "category": "map",
+    "file": "Zenkai-Opcode-PushCurrentVariant.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 11,
+    "name": "PushActiveCharIndex",
+    "category": "character",
+    "file": "Zenkai-Opcode-PushActiveCharIndex.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 12,
+    "name": "PushActiveCharName",
+    "category": "character",
+    "file": "Zenkai-Opcode-PushActiveCharName.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 13,
+    "name": "PushActiveCharHP",
+    "category": "character",
+    "file": "Zenkai-Opcode-PushActiveCharHP.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 14,
+    "name": "PushActiveCharMaxHP",
+    "category": "character",
+    "file": "Zenkai-Opcode-PushActiveCharMaxHP.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 15,
+    "name": "PushActiveCharEP",
+    "category": "character",
+    "file": "Zenkai-Opcode-PushActiveCharEP.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 16,
+    "name": "PushActiveCharMaxEP",
+    "category": "character",
+    "file": "Zenkai-Opcode-PushActiveCharMaxEP.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 17,
+    "name": "StackRand",
+    "category": "stack",
+    "file": "Zenkai-Opcode-StackRand.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 18,
+    "name": "StackRandChance",
+    "category": "stack",
+    "file": "Zenkai-Opcode-StackRandChance.md",
+    "confidence": "medium"
+  },
+  {
+    "index": 19,
+    "name": "StackTestQuestFlag",
+    "category": "quest",
+    "file": "Zenkai-Opcode-StackTestQuestFlag.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 20,
+    "name": "StackTestQuestFlagNot",
+    "category": "quest",
+    "file": "Zenkai-Opcode-StackTestQuestFlagNot.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 21,
+    "name": "StackGetItemCount",
+    "category": "quest",
+    "file": "Zenkai-Opcode-StackGetItemCount.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 22,
+    "name": "StackGetCharLevel",
+    "category": "character",
+    "file": "Zenkai-Opcode-StackGetCharLevel.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 23,
+    "name": "StackTestPartyMemberFlag",
+    "category": "quest",
+    "file": "Zenkai-Opcode-StackTestPartyMemberFlag.md",
+    "confidence": "medium"
+  },
+  {
+    "index": 24,
+    "name": "DisableLayer",
+    "category": "visual",
+    "file": "Zenkai-Opcode-DisableLayer.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 25,
+    "name": "EnableLayer",
+    "category": "visual",
+    "file": "Zenkai-Opcode-EnableLayer.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 26,
+    "name": "PickUpItem",
+    "category": "quest",
+    "file": "Zenkai-Opcode-PickUpItem.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 27,
+    "name": "StackSetPartyFlag",
+    "category": "quest",
+    "file": "Zenkai-Opcode-StackSetPartyFlag.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 28,
+    "name": "StackClearPartyFlag",
+    "category": "quest",
+    "file": "Zenkai-Opcode-StackClearPartyFlag.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 29,
+    "name": "FindCharacterEntity",
+    "category": "entity",
+    "file": "Zenkai-Opcode-FindCharacterEntity.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 30,
+    "name": "FindEntityByType",
+    "category": "entity",
+    "file": "Zenkai-Opcode-FindEntityByType.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 31,
+    "name": "sub_800977A",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800977A.md",
+    "confidence": "low"
+  },
+  {
+    "index": 32,
+    "name": "CenterCameraOnChar",
+    "category": "entity",
+    "file": "Zenkai-Opcode-CenterCameraOnChar.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 33,
+    "name": "SetActiveEntity",
+    "category": "entity",
+    "file": "Zenkai-Opcode-SetActiveEntity.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 34,
+    "name": "SetMapRestoreFlag",
+    "category": "map",
+    "file": "Zenkai-Opcode-SetMapRestoreFlag.md",
+    "confidence": "medium"
+  },
+  {
+    "index": 35,
+    "name": "LoadMapWithEntities",
+    "category": "map",
+    "file": "Zenkai-Opcode-LoadMapWithEntities.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 36,
+    "name": "LoadMapNoEntities",
+    "category": "map",
+    "file": "Zenkai-Opcode-LoadMapNoEntities.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 37,
+    "name": "RestoreMap",
+    "category": "map",
+    "file": "Zenkai-Opcode-RestoreMap.md",
+    "confidence": "medium"
+  },
+  {
+    "index": 38,
+    "name": "WarpToMapWithEntities",
+    "category": "map",
+    "file": "Zenkai-Opcode-WarpToMapWithEntities.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 39,
+    "name": "WarpToMapNoEntities",
+    "category": "map",
+    "file": "Zenkai-Opcode-WarpToMapNoEntities.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 40,
+    "name": "FadeOut",
+    "category": "visual",
+    "file": "Zenkai-Opcode-FadeOut.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 41,
+    "name": "FadeFromWhite",
+    "category": "visual",
+    "file": "Zenkai-Opcode-FadeFromWhite.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 42,
+    "name": "FadeToWhite",
+    "category": "visual",
+    "file": "Zenkai-Opcode-FadeToWhite.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 43,
+    "name": "sub_8009B94",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_8009B94.md",
+    "confidence": "low"
+  },
+  {
+    "index": 44,
+    "name": "sub_8009BBC",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_8009BBC.md",
+    "confidence": "low"
+  },
+  {
+    "index": 45,
+    "name": "UploadSpritePalette",
+    "category": "visual",
+    "file": "Zenkai-Opcode-UploadSpritePalette.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 46,
+    "name": "PlayAudio",
+    "category": "audio",
+    "file": "Zenkai-Opcode-PlayAudio.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 47,
+    "name": "StopAudio",
+    "category": "audio",
+    "file": "Zenkai-Opcode-StopAudio.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 48,
+    "name": "StopAllAudio",
+    "category": "audio",
+    "file": "Zenkai-Opcode-StopAllAudio.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 50,
+    "name": "StopMusic",
+    "category": "audio",
+    "file": "Zenkai-Opcode-StopMusic.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 51,
+    "name": "SpawnCharacterEntity",
+    "category": "entity",
+    "file": "Zenkai-Opcode-SpawnCharacterEntity.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 52,
+    "name": "DespawnEntity",
+    "category": "entity",
+    "file": "Zenkai-Opcode-DespawnEntity.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 53,
+    "name": "sub_8009D4A",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_8009D4A.md",
+    "confidence": "low"
+  },
+  {
+    "index": 54,
+    "name": "MoveEntityToPosition",
+    "category": "entity",
+    "file": "Zenkai-Opcode-MoveEntityToPosition.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 55,
+    "name": "SetEntityFacing",
+    "category": "entity",
+    "file": "Zenkai-Opcode-SetEntityFacing.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 56,
+    "name": "SetEntityFollow",
+    "category": "entity",
+    "file": "Zenkai-Opcode-SetEntityFollow.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 57,
+    "name": "SetEntityAnimation",
+    "category": "entity",
+    "file": "Zenkai-Opcode-SetEntityAnimation.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 58,
+    "name": "sub_800A044",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800A044.md",
+    "confidence": "low"
+  },
+  {
+    "index": 59,
+    "name": "Deprecated_CharacterSpecialAttack",
+    "category": "character",
+    "file": "Zenkai-Opcode-Deprecated_CharacterSpecialAttack.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 60,
+    "name": "sub_800A09A",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800A09A.md",
+    "confidence": "low"
+  },
+  {
+    "index": 61,
+    "name": "Deprecated_CharacterFollow",
+    "category": "character",
+    "file": "Zenkai-Opcode-Deprecated_CharacterFollow.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 62,
+    "name": "sub_800A44E",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800A44E.md",
+    "confidence": "low"
+  },
+  {
+    "index": 63,
+    "name": "BeginCommandBatch",
+    "category": "system",
+    "file": "Zenkai-Opcode-BeginCommandBatch.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 64,
+    "name": "CommitCommandBatch",
+    "category": "system",
+    "file": "Zenkai-Opcode-CommitCommandBatch.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 65,
+    "name": "PlayAudioBlocking",
+    "category": "audio",
+    "file": "Zenkai-Opcode-PlayAudioBlocking.md",
+    "confidence": "medium"
+  },
+  {
+    "index": 66,
+    "name": "Deprecated_ShowImage",
+    "category": "visual",
+    "file": "Zenkai-Opcode-Deprecated_ShowImage.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 67,
+    "name": "sub_800A622",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800A622.md",
+    "confidence": "low"
+  },
+  {
+    "index": 68,
+    "name": "sub_800A638",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800A638.md",
+    "confidence": "low"
+  },
+  {
+    "index": 69,
+    "name": "WaitFrames",
+    "category": "timing",
+    "file": "Zenkai-Opcode-WaitFrames.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 70,
+    "name": "SetActiveCharacter",
+    "category": "character",
+    "file": "Zenkai-Opcode-SetActiveCharacter.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 71,
+    "name": "SetCollisionRect",
+    "category": "entity",
+    "file": "Zenkai-Opcode-SetCollisionRect.md",
+    "confidence": "medium"
+  },
+  {
+    "index": 72,
+    "name": "ClearCollisionRect",
+    "category": "entity",
+    "file": "Zenkai-Opcode-ClearCollisionRect.md",
+    "confidence": "medium"
+  },
+  {
+    "index": 73,
+    "name": "SetCharacterTransformation",
+    "category": "character",
+    "file": "Zenkai-Opcode-SetCharacterTransformation.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 74,
+    "name": "ReloadMap",
+    "category": "map",
+    "file": "Zenkai-Opcode-ReloadMap.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 75,
+    "name": "PushActiveCharNameUpper",
+    "category": "character",
+    "file": "Zenkai-Opcode-PushActiveCharNameUpper.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 76,
+    "name": "RemoveItem",
+    "category": "quest",
+    "file": "Zenkai-Opcode-RemoveItem.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 77,
+    "name": "RemoveItems",
+    "category": "quest",
+    "file": "Zenkai-Opcode-RemoveItems.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 78,
+    "name": "sub_8009688",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_8009688.md",
+    "confidence": "low"
+  },
+  {
+    "index": 79,
+    "name": "SetCharacterInPartyFlag",
+    "category": "character",
+    "file": "Zenkai-Opcode-SetCharacterInPartyFlag.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 80,
+    "name": "SetCharacterFlag_Bit1",
+    "category": "character",
+    "file": "Zenkai-Opcode-SetCharacterFlag_Bit1.md",
+    "confidence": "medium"
+  },
+  {
+    "index": 81,
+    "name": "ClearCharacterFlag_Bit1",
+    "category": "character",
+    "file": "Zenkai-Opcode-ClearCharacterFlag_Bit1.md",
+    "confidence": "medium"
+  },
+  {
+    "index": 82,
+    "name": "SetCharacterFlag_Bit5",
+    "category": "character",
+    "file": "Zenkai-Opcode-SetCharacterFlag_Bit5.md",
+    "confidence": "medium"
+  },
+  {
+    "index": 83,
+    "name": "SetCharacterFlag_Dynamic",
+    "category": "character",
+    "file": "Zenkai-Opcode-SetCharacterFlag_Dynamic.md",
+    "confidence": "medium"
+  },
+  {
+    "index": 84,
+    "name": "TriggerMapEvent",
+    "category": "map",
+    "file": "Zenkai-Opcode-TriggerMapEvent.md",
+    "confidence": "medium"
+  },
+  {
+    "index": 85,
+    "name": "FadeIn",
+    "category": "visual",
+    "file": "Zenkai-Opcode-FadeIn.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 86,
+    "name": "SetPlayerVisible",
+    "category": "entity",
+    "file": "Zenkai-Opcode-SetPlayerVisible.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 87,
+    "name": "SpawnItem",
+    "category": "quest",
+    "file": "Zenkai-Opcode-SpawnItem.md",
+    "confidence": "medium"
+  },
+  {
+    "index": 88,
+    "name": "sub_800AC00",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800AC00.md",
+    "confidence": "low"
+  },
+  {
+    "index": 89,
+    "name": "sub_8009D94",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_8009D94.md",
+    "confidence": "low"
+  },
+  {
+    "index": 90,
+    "name": "sub_800AB44",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800AB44.md",
+    "confidence": "low"
+  },
+  {
+    "index": 91,
+    "name": "ClearCharacterInPartyFlag",
+    "category": "character",
+    "file": "Zenkai-Opcode-ClearCharacterInPartyFlag.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 93,
+    "name": "sub_800A49A",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800A49A.md",
+    "confidence": "low"
+  },
+  {
+    "index": 94,
+    "name": "sub_800A526",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800A526.md",
+    "confidence": "low"
+  },
+  {
+    "index": 95,
+    "name": "sub_800A572",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800A572.md",
+    "confidence": "low"
+  },
+  {
+    "index": 96,
+    "name": "sub_800A158",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800A158.md",
+    "confidence": "low"
+  },
+  {
+    "index": 97,
+    "name": "ReturnToTitleScreen",
+    "category": "system",
+    "file": "Zenkai-Opcode-ReturnToTitleScreen.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 98,
+    "name": "SetCharacterLevel",
+    "category": "character",
+    "file": "Zenkai-Opcode-SetCharacterLevel.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 99,
+    "name": "sub_800A210",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800A210.md",
+    "confidence": "low"
+  },
+  {
+    "index": 100,
+    "name": "sub_800A4DA",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800A4DA.md",
+    "confidence": "low"
+  },
+  {
+    "index": 101,
+    "name": "sub_800AC5C",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800AC5C.md",
+    "confidence": "low"
+  },
+  {
+    "index": 102,
+    "name": "sub_800ACAC",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800ACAC.md",
+    "confidence": "low"
+  },
+  {
+    "index": 103,
+    "name": "sub_800ACEA",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800ACEA.md",
+    "confidence": "low"
+  },
+  {
+    "index": 104,
+    "name": "DespawnCharacterAndRecordPosition",
+    "category": "entity",
+    "file": "Zenkai-Opcode-DespawnCharacterAndRecordPosition.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 105,
+    "name": "StackGetCharHP",
+    "category": "character",
+    "file": "Zenkai-Opcode-StackGetCharHP.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 106,
+    "name": "StackGetCharEP",
+    "category": "character",
+    "file": "Zenkai-Opcode-StackGetCharEP.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 107,
+    "name": "StackGetCharMaxHP",
+    "category": "character",
+    "file": "Zenkai-Opcode-StackGetCharMaxHP.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 108,
+    "name": "StackGetCharMaxEP",
+    "category": "character",
+    "file": "Zenkai-Opcode-StackGetCharMaxEP.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 109,
+    "name": "SetCharHP",
+    "category": "character",
+    "file": "Zenkai-Opcode-SetCharHP.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 110,
+    "name": "SetCharEP",
+    "category": "character",
+    "file": "Zenkai-Opcode-SetCharEP.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 111,
+    "name": "PlayAudioVolume",
+    "category": "audio",
+    "file": "Zenkai-Opcode-PlayAudioVolume.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 112,
+    "name": "sub_800AE76",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800AE76.md",
+    "confidence": "low"
+  },
+  {
+    "index": 113,
+    "name": "EnableMenuAccess",
+    "category": "system",
+    "file": "Zenkai-Opcode-EnableMenuAccess.md",
+    "confidence": "medium"
+  },
+  {
+    "index": 114,
+    "name": "EnableDragonRadar",
+    "category": "system",
+    "file": "Zenkai-Opcode-EnableDragonRadar.md",
+    "confidence": "medium"
+  },
+  {
+    "index": 115,
+    "name": "SetActiveCharacterNoReset",
+    "category": "character",
+    "file": "Zenkai-Opcode-SetActiveCharacterNoReset.md",
+    "confidence": "medium"
+  },
+  {
+    "index": 116,
+    "name": "ResetNonActiveSprites",
+    "category": "visual",
+    "file": "Zenkai-Opcode-ResetNonActiveSprites.md",
+    "confidence": "medium"
+  },
+  {
+    "index": 117,
+    "name": "sub_800A850",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800A850.md",
+    "confidence": "low"
+  },
+  {
+    "index": 118,
+    "name": "sub_800A89E",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800A89E.md",
+    "confidence": "low"
+  },
+  {
+    "index": 119,
+    "name": "GetActiveEntityContext",
+    "category": "system",
+    "file": "Zenkai-Opcode-GetActiveEntityContext.md",
+    "confidence": "medium"
+  },
+  {
+    "index": 120,
+    "name": "sub_800AD3E",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800AD3E.md",
+    "confidence": "low"
+  },
+  {
+    "index": 121,
+    "name": "sub_800A004",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800A004.md",
+    "confidence": "low"
+  },
+  {
+    "index": 122,
+    "name": "DisableWorld",
+    "category": "map",
+    "file": "Zenkai-Opcode-DisableWorld.md",
+    "confidence": "medium"
+  },
+  {
+    "index": 123,
+    "name": "EnableWorld",
+    "category": "map",
+    "file": "Zenkai-Opcode-EnableWorld.md",
+    "confidence": "medium"
+  },
+  {
+    "index": 124,
+    "name": "sub_800AEF0",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800AEF0.md",
+    "confidence": "low"
+  },
+  {
+    "index": 125,
+    "name": "sub_800AF44",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800AF44.md",
+    "confidence": "low"
+  },
+  {
+    "index": 126,
+    "name": "PushActiveCharIsTransformed",
+    "category": "character",
+    "file": "Zenkai-Opcode-PushActiveCharIsTransformed.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 127,
+    "name": "SpawnMapEntity",
+    "category": "map",
+    "file": "Zenkai-Opcode-SpawnMapEntity.md",
+    "confidence": "medium"
+  },
+  {
+    "index": 128,
+    "name": "SetQuestFlag",
+    "category": "quest",
+    "file": "Zenkai-Opcode-SetQuestFlag.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 129,
+    "name": "PushSaveStatePtr",
+    "category": "system",
+    "file": "Zenkai-Opcode-PushSaveStatePtr.md",
+    "confidence": "medium"
+  },
+  {
+    "index": 130,
+    "name": "sub_800AFD4",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800AFD4.md",
+    "confidence": "low"
+  },
+  {
+    "index": 131,
+    "name": "PushLevelUpStat1",
+    "category": "character",
+    "file": "Zenkai-Opcode-PushLevelUpStat1.md",
+    "confidence": "medium"
+  },
+  {
+    "index": 132,
+    "name": "PushLevelUpStat2",
+    "category": "character",
+    "file": "Zenkai-Opcode-PushLevelUpStat2.md",
+    "confidence": "medium"
+  },
+  {
+    "index": 133,
+    "name": "PushLevelUpStat3",
+    "category": "character",
+    "file": "Zenkai-Opcode-PushLevelUpStat3.md",
+    "confidence": "medium"
+  },
+  {
+    "index": 134,
+    "name": "sub_800A276",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800A276.md",
+    "confidence": "low"
+  },
+  {
+    "index": 135,
+    "name": "sub_800A2C2",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800A2C2.md",
+    "confidence": "low"
+  },
+  {
+    "index": 136,
+    "name": "sub_800A346",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800A346.md",
+    "confidence": "low"
+  },
+  {
+    "index": 137,
+    "name": "sub_800A3A2",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800A3A2.md",
+    "confidence": "low"
+  },
+  {
+    "index": 138,
+    "name": "EnterSleepMode",
+    "category": "system",
+    "file": "Zenkai-Opcode-EnterSleepMode.md",
+    "confidence": "medium"
+  },
+  {
+    "index": 139,
+    "name": "AddEXP",
+    "category": "character",
+    "file": "Zenkai-Opcode-AddEXP.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 140,
+    "name": "sub_8009F3C",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_8009F3C.md",
+    "confidence": "low"
+  },
+  {
+    "index": 141,
+    "name": "RegisterScouterEntry",
+    "category": "quest",
+    "file": "Zenkai-Opcode-RegisterScouterEntry.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 142,
+    "name": "sub_800A1B4",
+    "category": "unknown",
+    "file": "Zenkai-Opcode-sub_800A1B4.md",
+    "confidence": "low"
+  },
+  {
+    "index": 143,
+    "name": "PushEntityPosition",
+    "category": "entity",
+    "file": "Zenkai-Opcode-PushEntityPosition.md",
+    "confidence": "confirmed"
+  },
+  {
+    "index": 144,
+    "name": "SetEntityPosition",
+    "category": "entity",
+    "file": "Zenkai-Opcode-SetEntityPosition.md",
+    "confidence": "confirmed"
+  }
+]

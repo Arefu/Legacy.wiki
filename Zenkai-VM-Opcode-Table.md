@@ -120,7 +120,7 @@ Confidence: **confirmed** (behavior verified against decompiled ASM and/or real 
 | 111 | 0x6F | [PlayAudioVolume](Zenkai-Opcode-PlayAudioVolume) | audio | confirmed |
 | 112 | 0x70 | [sub_800AE76](Zenkai-Opcode-sub_800AE76) | unknown | low |
 | 113 | 0x71 | [EnableMenuAccess](Zenkai-Opcode-EnableMenuAccess) | system | medium |
-| 114 | 0x72 | [EnableDragonRadar](Zenkai-Opcode-EnableDragonRadar) | system | medium |
+| 114 | 0x72 | [EnableDragonRadar](Zenkai-Opcode-EnableDragonRadar) | system | confirmed |
 | 115 | 0x73 | [SetActiveCharacterNoReset](Zenkai-Opcode-SetActiveCharacterNoReset) | character | medium |
 | 116 | 0x74 | [ResetNonActiveSprites](Zenkai-Opcode-ResetNonActiveSprites) | visual | medium |
 | 117 | 0x75 | [sub_800A850](Zenkai-Opcode-sub_800A850) | unknown | low |

@@ -10,7 +10,7 @@ EnableDragonRadar()
 
 ## Remarks
 
-No arguments. Sets bit 3 (`\|= 8`) of `g_PartyState.saveExists`. The world/overview map draw routine (`sub_8017ACC`) gates per-location marker highlight logic on this exact bit — candidate "Dragon Radar / world map unlocked". Rename is a strong candidate but unverified in-game.
+No arguments. Sets bit 3 (`\|= 8`) of `g_PartyState.saveExists`. The world/overview map draw routine (`sub_8017ACC`) gates per-location marker highlight logic on this exact bit. **Confirmed in-game.**
 
 ## Examples
 
