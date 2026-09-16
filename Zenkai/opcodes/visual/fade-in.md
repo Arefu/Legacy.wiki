@@ -29,7 +29,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [FadeOut](../visual/fade-out.md)
+- [FadeOut](../visual/fade-out)
 
 ## Applies To
 

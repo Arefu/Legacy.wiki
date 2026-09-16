@@ -24,8 +24,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [PushActiveCharMaxEP](../character/push-active-char-max-ep.md)
-- [StackGetCharEP](../character/stack-get-char-ep.md)
+- [PushActiveCharMaxEP](../character/push-active-char-max-ep)
+- [StackGetCharEP](../character/stack-get-char-ep)
 
 ## Applies To
 

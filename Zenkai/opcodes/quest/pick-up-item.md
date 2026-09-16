@@ -32,10 +32,10 @@ From the same YAJIROBE dialog conversation — a mode-0 (script-only, no text bo
 
 ## See Also
 
-- [RemoveItem](../quest/remove-item.md)
-- [RemoveItems](../quest/remove-items.md)
-- [StackGetItemCount](../quest/stack-get-item-count.md)
-- [SpawnItem](../quest/spawn-item.md)
+- [RemoveItem](../quest/remove-item)
+- [RemoveItems](../quest/remove-items)
+- [StackGetItemCount](../quest/stack-get-item-count)
+- [SpawnItem](../quest/spawn-item)
 
 ## Applies To
 

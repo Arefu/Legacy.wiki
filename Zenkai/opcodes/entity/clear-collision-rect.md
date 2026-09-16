@@ -22,7 +22,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [SetCollisionRect](../entity/set-collision-rect.md)
+- [SetCollisionRect](../entity/set-collision-rect)
 
 ## Applies To
 

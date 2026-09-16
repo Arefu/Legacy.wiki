@@ -31,7 +31,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [StackGetCharHP](../character/stack-get-char-hp.md)
+- [StackGetCharHP](../character/stack-get-char-hp)
 
 ## Applies To
 

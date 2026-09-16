@@ -29,8 +29,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [SpawnCharacterEntity](../entity/spawn-character-entity.md)
-- [DespawnCharacterAndRecordPosition](../entity/despawn-character-and-record-position.md)
+- [SpawnCharacterEntity](../entity/spawn-character-entity)
+- [DespawnCharacterAndRecordPosition](../entity/despawn-character-and-record-position)
 
 ## Applies To
 

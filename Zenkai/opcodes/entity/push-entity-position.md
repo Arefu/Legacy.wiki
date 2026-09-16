@@ -31,7 +31,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [SetEntityPosition](../entity/set-entity-position.md)
+- [SetEntityPosition](../entity/set-entity-position)
 
 ## Applies To
 

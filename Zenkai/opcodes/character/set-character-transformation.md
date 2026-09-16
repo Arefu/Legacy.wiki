@@ -34,7 +34,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [PushActiveCharIsTransformed](../character/push-active-char-is-transformed.md)
+- [PushActiveCharIsTransformed](../character/push-active-char-is-transformed)
 
 ## Applies To
 

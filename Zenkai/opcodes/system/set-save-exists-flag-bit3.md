@@ -22,7 +22,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [SetSaveExistsFlag_Bit2](../system/set-save-exists-flag-bit2.md)
+- [SetSaveExistsFlag_Bit2](../system/set-save-exists-flag-bit2)
 
 ## Applies To
 

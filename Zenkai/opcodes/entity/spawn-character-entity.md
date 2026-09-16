@@ -39,8 +39,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [DespawnEntity](../entity/despawn-entity.md)
-- [FindCharacterEntity](../entity/find-character-entity.md)
+- [DespawnEntity](../entity/despawn-entity)
+- [FindCharacterEntity](../entity/find-character-entity)
 
 ## Applies To
 

@@ -31,8 +31,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [SetCharHP](../character/set-char-hp.md)
-- [PushActiveCharHP](../character/push-active-char-hp.md)
+- [SetCharHP](../character/set-char-hp)
+- [PushActiveCharHP](../character/push-active-char-hp)
 
 ## Applies To
 

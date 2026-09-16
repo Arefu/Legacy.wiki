@@ -71,9 +71,9 @@ pass; shown to illustrate the branch direction only):
 
 ## See Also
 
-- [Main Dispatch Table](../../vm/dispatch-table.md)
-- [Opcode Table](../../vm/opcode-table.md)
-- [StackTestQuestFlag](../quest/stack-test-quest-flag.md)
+- [Main Dispatch Table](../../vm/dispatch-table)
+- [Opcode Table](../../vm/opcode-table)
+- [StackTestQuestFlag](../quest/stack-test-quest-flag)
 
 ## Applies To
 

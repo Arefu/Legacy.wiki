@@ -34,8 +34,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [PlayAudio](../audio/play-audio.md)
-- [PlayAudioBlocking](../audio/play-audio-blocking.md)
+- [PlayAudio](../audio/play-audio)
+- [PlayAudioBlocking](../audio/play-audio-blocking)
 
 ## Applies To
 

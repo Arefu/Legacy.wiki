@@ -34,7 +34,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [sub_800A09A](../unknown/sub-800-a09-a.md)
+- [sub_800A09A](../unknown/sub-800-a09-a)
 
 ## Applies To
 

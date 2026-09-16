@@ -29,7 +29,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [SetActiveEntity](../entity/set-active-entity.md)
+- [SetActiveEntity](../entity/set-active-entity)
 
 ## Applies To
 

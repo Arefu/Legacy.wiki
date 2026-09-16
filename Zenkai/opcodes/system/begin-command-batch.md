@@ -22,7 +22,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [CommitCommandBatch](../system/commit-command-batch.md)
+- [CommitCommandBatch](../system/commit-command-batch)
 
 ## Applies To
 

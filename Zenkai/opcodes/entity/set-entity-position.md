@@ -39,8 +39,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [PushEntityPosition](../entity/push-entity-position.md)
-- [MoveEntityToPosition](../entity/move-entity-to-position.md)
+- [PushEntityPosition](../entity/push-entity-position)
+- [MoveEntityToPosition](../entity/move-entity-to-position)
 
 ## Applies To
 

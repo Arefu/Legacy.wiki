@@ -31,7 +31,7 @@ From [Intro Sequence Script #2](https://github.com/Arefu/Legacy/wiki/Zenkai-Exam
 
 ## See Also
 
-- [EnableLayer](../visual/enable-layer.md)
+- [EnableLayer](../visual/enable-layer)
 
 ## Applies To
 

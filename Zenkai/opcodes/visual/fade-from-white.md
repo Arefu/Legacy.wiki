@@ -29,8 +29,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [FadeToWhite](../visual/fade-to-white.md)
-- [FadeIn](../visual/fade-in.md)
+- [FadeToWhite](../visual/fade-to-white)
+- [FadeIn](../visual/fade-in)
 
 ## Applies To
 

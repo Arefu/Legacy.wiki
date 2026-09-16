@@ -29,8 +29,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [SetCharacterFlag_Bit0](../character/set-character-flag-bit0.md)
-- [SetCharacterFlag_Dynamic](../character/set-character-flag-dynamic.md)
+- [SetCharacterFlag_Bit0](../character/set-character-flag-bit0)
+- [SetCharacterFlag_Dynamic](../character/set-character-flag-dynamic)
 
 ## Applies To
 

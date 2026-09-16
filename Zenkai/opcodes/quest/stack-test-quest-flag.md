@@ -31,9 +31,9 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [StackTestQuestFlagNot](../quest/stack-test-quest-flag-not.md)
-- [SetQuestFlag](../quest/set-quest-flag.md)
-- [StackTestPartyMemberFlag](../quest/stack-test-party-member-flag.md)
+- [StackTestQuestFlagNot](../quest/stack-test-quest-flag-not)
+- [SetQuestFlag](../quest/set-quest-flag)
+- [StackTestPartyMemberFlag](../quest/stack-test-party-member-flag)
 
 ## Applies To
 

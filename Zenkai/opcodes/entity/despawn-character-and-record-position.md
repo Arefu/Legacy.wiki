@@ -34,8 +34,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [DespawnEntity](../entity/despawn-entity.md)
-- [SetPlayerVisible](../entity/set-player-visible.md)
+- [DespawnEntity](../entity/despawn-entity)
+- [SetPlayerVisible](../entity/set-player-visible)
 
 ## Applies To
 

@@ -34,9 +34,9 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [SetCharacterFlag_Bit0](../character/set-character-flag-bit0.md)
-- [SetCharacterFlag_Bit1](../character/set-character-flag-bit1.md)
-- [SetCharacterFlag_Bit5](../character/set-character-flag-bit5.md)
+- [SetCharacterFlag_Bit0](../character/set-character-flag-bit0)
+- [SetCharacterFlag_Bit1](../character/set-character-flag-bit1)
+- [SetCharacterFlag_Bit5](../character/set-character-flag-bit5)
 
 ## Applies To
 

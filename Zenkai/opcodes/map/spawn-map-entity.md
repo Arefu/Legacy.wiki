@@ -39,8 +39,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [TriggerMapEvent](../map/trigger-map-event.md)
-- [SpawnCharacterEntity](../entity/spawn-character-entity.md)
+- [TriggerMapEvent](../map/trigger-map-event)
+- [SpawnCharacterEntity](../entity/spawn-character-entity)
 
 ## Applies To
 

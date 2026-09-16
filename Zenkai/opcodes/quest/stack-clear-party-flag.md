@@ -29,7 +29,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [StackSetPartyFlag](../quest/stack-set-party-flag.md)
+- [StackSetPartyFlag](../quest/stack-set-party-flag)
 
 ## Applies To
 

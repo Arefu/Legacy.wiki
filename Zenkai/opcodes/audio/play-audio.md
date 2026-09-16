@@ -29,10 +29,10 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [StopAudio](../audio/stop-audio.md)
-- [PlayAudioBlocking](../audio/play-audio-blocking.md)
-- [PlayAudioVolume](../audio/play-audio-volume.md)
-- [PlayMusic](../../Audio/PlayMusic.md)
+- [StopAudio](../audio/stop-audio)
+- [PlayAudioBlocking](../audio/play-audio-blocking)
+- [PlayAudioVolume](../audio/play-audio-volume)
+- [PlayMusic](../../Audio/PlayMusic)
 
 ## Applies To
 

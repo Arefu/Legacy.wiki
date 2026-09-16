@@ -18,8 +18,8 @@ The ID of the music track to play.
 
 Music playback begins immediately when this opcode is executed. If music is already playing it will
 be replaced without fading out. To stop music without starting a new track use
-[StopMusic](../opcodes/audio/stop-music.md). To fade out before switching tracks consider calling
-[FadeOut](../opcodes/visual/fade-out.md) before this opcode.
+[StopMusic](../opcodes/audio/stop-music). To fade out before switching tracks consider calling
+[FadeOut](../opcodes/visual/fade-out) before this opcode.
 
 ## Examples
 
@@ -37,10 +37,10 @@ The index of this op code is 0x31 (49)
 
 ## See Also
 
-- [StopMusic](../opcodes/audio/stop-music.md)
-- [PlayAudio](../opcodes/audio/play-audio.md)
-- [StopAudio](../opcodes/audio/stop-audio.md)
-- [FadeOut](../opcodes/visual/fade-out.md)
+- [StopMusic](../opcodes/audio/stop-music)
+- [PlayAudio](../opcodes/audio/play-audio)
+- [StopAudio](../opcodes/audio/stop-audio)
+- [FadeOut](../opcodes/visual/fade-out)
 
 ## Applies To
 

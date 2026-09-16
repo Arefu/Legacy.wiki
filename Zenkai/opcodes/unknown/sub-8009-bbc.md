@@ -31,7 +31,7 @@ From [Intro Sequence Script #2](https://github.com/Arefu/Legacy/wiki/Zenkai-Exam
 
 ## See Also
 
-- [sub_8009B94](../unknown/sub-8009-b94.md)
+- [sub_8009B94](../unknown/sub-8009-b94)
 
 ## Applies To
 

@@ -34,8 +34,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [SetCharacterLevel](../character/set-character-level.md)
-- [StackGetCharLevel](../character/stack-get-char-level.md)
+- [SetCharacterLevel](../character/set-character-level)
+- [StackGetCharLevel](../character/stack-get-char-level)
 
 ## Applies To
 

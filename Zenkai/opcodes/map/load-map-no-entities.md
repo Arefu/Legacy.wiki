@@ -49,7 +49,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [LoadMapWithEntities](../map/load-map-with-entities.md)
+- [LoadMapWithEntities](../map/load-map-with-entities)
 
 ## Applies To
 

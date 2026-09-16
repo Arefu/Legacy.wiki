@@ -31,7 +31,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [StackRand](../stack/stack-rand.md)
+- [StackRand](../stack/stack-rand)
 
 ## Applies To
 

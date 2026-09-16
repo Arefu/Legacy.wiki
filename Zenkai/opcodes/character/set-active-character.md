@@ -31,8 +31,8 @@ From [Intro Sequence Script #2](https://github.com/Arefu/Legacy/wiki/Zenkai-Exam
 
 ## See Also
 
-- [SetActiveCharacterNoReset](../character/set-active-character-no-reset.md)
-- [PushActiveCharIndex](../character/push-active-char-index.md)
+- [SetActiveCharacterNoReset](../character/set-active-character-no-reset)
+- [PushActiveCharIndex](../character/push-active-char-index)
 
 ## Applies To
 

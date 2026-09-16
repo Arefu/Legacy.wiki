@@ -29,7 +29,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [CenterCameraOnChar](../entity/center-camera-on-char.md)
+- [CenterCameraOnChar](../entity/center-camera-on-char)
 
 ## Applies To
 

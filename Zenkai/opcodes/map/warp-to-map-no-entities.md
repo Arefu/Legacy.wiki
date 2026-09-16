@@ -47,7 +47,7 @@ From [Intro Sequence Script #2](https://github.com/Arefu/Legacy/wiki/Zenkai-Exam
 
 ## See Also
 
-- [WarpToMapWithEntities](../map/warp-to-map-with-entities.md)
+- [WarpToMapWithEntities](../map/warp-to-map-with-entities)
 
 ## Applies To
 

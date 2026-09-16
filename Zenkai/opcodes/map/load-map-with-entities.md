@@ -47,10 +47,10 @@ From [Intro Sequence Script #1](https://github.com/Arefu/Legacy/wiki/Zenkai-Exam
 
 ## See Also
 
-- [LoadMapNoEntities](../map/load-map-no-entities.md)
-- [WarpToMapWithEntities](../map/warp-to-map-with-entities.md)
-- [WarpToMapNoEntities](../map/warp-to-map-no-entities.md)
-- [ReloadMap](../map/reload-map.md)
+- [LoadMapNoEntities](../map/load-map-no-entities)
+- [WarpToMapWithEntities](../map/warp-to-map-with-entities)
+- [WarpToMapNoEntities](../map/warp-to-map-no-entities)
+- [ReloadMap](../map/reload-map)
 
 ## Applies To
 

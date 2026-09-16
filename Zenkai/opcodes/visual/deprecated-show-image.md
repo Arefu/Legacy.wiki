@@ -22,7 +22,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [Deprecated_CharacterSpecialAttack](../character/deprecated-character-special-attack.md)
+- [Deprecated_CharacterSpecialAttack](../character/deprecated-character-special-attack)
 
 ## Applies To
 

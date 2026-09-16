@@ -31,8 +31,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [FindEntityByType](../entity/find-entity-by-type.md)
-- [SpawnCharacterEntity](../entity/spawn-character-entity.md)
+- [FindEntityByType](../entity/find-entity-by-type)
+- [SpawnCharacterEntity](../entity/spawn-character-entity)
 
 ## Applies To
 

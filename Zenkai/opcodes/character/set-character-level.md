@@ -35,8 +35,8 @@ From [Intro Sequence Script #2](https://github.com/Arefu/Legacy/wiki/Zenkai-Exam
 
 ## See Also
 
-- [AddEXP](../character/add-exp.md)
-- [StackGetCharLevel](../character/stack-get-char-level.md)
+- [AddEXP](../character/add-exp)
+- [StackGetCharLevel](../character/stack-get-char-level)
 
 ## Applies To
 

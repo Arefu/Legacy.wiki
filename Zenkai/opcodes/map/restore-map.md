@@ -22,7 +22,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [SetMapRestoreFlag](../map/set-map-restore-flag.md)
+- [SetMapRestoreFlag](../map/set-map-restore-flag)
 
 ## Applies To
 

@@ -29,7 +29,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [SetActiveCharacter](../character/set-active-character.md)
+- [SetActiveCharacter](../character/set-active-character)
 
 ## Applies To
 

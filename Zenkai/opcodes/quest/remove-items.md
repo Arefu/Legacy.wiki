@@ -34,7 +34,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [RemoveItem](../quest/remove-item.md)
+- [RemoveItem](../quest/remove-item)
 
 ## Applies To
 

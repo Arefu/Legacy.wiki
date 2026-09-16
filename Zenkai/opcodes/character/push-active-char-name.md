@@ -27,7 +27,7 @@ From the YAJIROBE "Senzu Bean gift" dialog entry (see `DBZKit/Dialog_Format.md`)
 
 ## See Also
 
-- [PushActiveCharNameUpper](../character/push-active-char-name-upper.md)
+- [PushActiveCharNameUpper](../character/push-active-char-name-upper)
 
 ## Applies To
 
