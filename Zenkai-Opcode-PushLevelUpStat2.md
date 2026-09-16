@@ -1,0 +1,34 @@
+# PushLevelUpStat2
+
+Second of three level-up stat values.
+
+## Syntax
+
+```cpp
+PushLevelUpStat2()
+```
+
+## Remarks
+
+Pushes a stat value related to the pending level-up onto the VM stack.
+
+Second of three level-up stat values.
+
+## Examples
+
+Minimal illustrative encoding (synthetic, not from a real ROM script):
+
+```cpp
+0x02, 0x84        // Step -> BytecodeVM_PushLevelUpStat2
+```
+
+## See Also
+
+- [PushLevelUpStat1](Zenkai-Opcode-PushLevelUpStat1)
+- [PushLevelUpStat3](Zenkai-Opcode-PushLevelUpStat3)
+
+## Applies To
+
+| Game             | Notes     |
+| ---------------- | --------- |
+| Legacy of Goku 2 | Supported |
