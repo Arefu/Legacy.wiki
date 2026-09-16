@@ -29,10 +29,10 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [ClearCharacterFlag_Bit0](../character/clear-character-flag-bit0)
-- [SetCharacterFlag_Bit1](../character/set-character-flag-bit1)
-- [SetCharacterFlag_Bit5](../character/set-character-flag-bit5)
-- [SetCharacterFlag_Dynamic](../character/set-character-flag-dynamic)
+- [ClearCharacterFlag_Bit0](clear-character-flag-bit0)
+- [SetCharacterFlag_Bit1](set-character-flag-bit1)
+- [SetCharacterFlag_Bit5](set-character-flag-bit5)
+- [SetCharacterFlag_Dynamic](set-character-flag-dynamic)
 
 ## Applies To
 

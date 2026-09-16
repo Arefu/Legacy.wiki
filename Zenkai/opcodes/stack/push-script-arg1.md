@@ -24,7 +24,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [PushScriptArg0](../stack/push-script-arg0)
+- [PushScriptArg0](push-script-arg0)
 
 ## Applies To
 

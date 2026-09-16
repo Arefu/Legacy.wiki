@@ -31,9 +31,9 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [PickUpItem](../quest/pick-up-item)
-- [RemoveItem](../quest/remove-item)
-- [RemoveItems](../quest/remove-items)
+- [PickUpItem](pick-up-item)
+- [RemoveItem](remove-item)
+- [RemoveItems](remove-items)
 
 ## Applies To
 

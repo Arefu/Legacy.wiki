@@ -29,8 +29,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [StackTestQuestFlag](../quest/stack-test-quest-flag)
-- [StackTestQuestFlagNot](../quest/stack-test-quest-flag-not)
+- [StackTestQuestFlag](stack-test-quest-flag)
+- [StackTestQuestFlagNot](stack-test-quest-flag-not)
 
 ## Applies To
 

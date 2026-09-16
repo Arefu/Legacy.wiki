@@ -22,7 +22,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [BeginCommandBatch](../system/begin-command-batch)
+- [BeginCommandBatch](begin-command-batch)
 
 ## Applies To
 

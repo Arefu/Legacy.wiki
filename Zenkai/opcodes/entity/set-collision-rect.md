@@ -44,7 +44,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [ClearCollisionRect](../entity/clear-collision-rect)
+- [ClearCollisionRect](clear-collision-rect)
 
 ## Applies To
 

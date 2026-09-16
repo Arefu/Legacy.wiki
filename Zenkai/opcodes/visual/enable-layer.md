@@ -29,7 +29,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [DisableLayer](../visual/disable-layer)
+- [DisableLayer](disable-layer)
 
 ## Applies To
 

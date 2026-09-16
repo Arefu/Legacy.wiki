@@ -34,7 +34,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [Deprecated_CharacterFollow](../character/deprecated-character-follow)
+- [Deprecated_CharacterFollow](deprecated-character-follow)
 
 ## Applies To
 

@@ -24,7 +24,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [PushActiveCharName](../character/push-active-char-name)
+- [PushActiveCharName](push-active-char-name)
 
 ## Applies To
 

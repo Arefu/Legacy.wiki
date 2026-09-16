@@ -29,7 +29,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [EnableWorld](../map/enable-world)
+- [EnableWorld](enable-world)
 
 ## Applies To
 

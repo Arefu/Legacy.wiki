@@ -31,8 +31,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [SetCharacterLevel](../character/set-character-level)
-- [AddEXP](../character/add-exp)
+- [SetCharacterLevel](set-character-level)
+- [AddEXP](add-exp)
 
 ## Applies To
 

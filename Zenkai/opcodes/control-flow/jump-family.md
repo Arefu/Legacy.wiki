@@ -43,7 +43,7 @@ disassembly listing of `Jump`.
 
 None of these three pop/push anything themselves except `JumpIfFalse`'s condition — they exist
 purely to redirect the VM's own instruction pointer within a single script's bytecode stream. This
-is a different mechanism from a [dialog entry](../../opcodes) chaining to a different entry via its
+is a different mechanism from a dialog entry chaining to a different entry via its
 `Index` field (see `DBZKit/Dialog_Format.md`) — that's a much coarser jump between entire dialog
 lines, not a branch inside one script.
 
@@ -71,9 +71,9 @@ pass; shown to illustrate the branch direction only):
 
 ## See Also
 
-- [Main Dispatch Table](../../vm/dispatch-table)
-- [Opcode Table](../../vm/opcode-table)
-- [StackTestQuestFlag](../quest/stack-test-quest-flag)
+- [Main Dispatch Table](dispatch-table)
+- [Opcode Table](opcode-table)
+- [StackTestQuestFlag](stack-test-quest-flag)
 
 ## Applies To
 

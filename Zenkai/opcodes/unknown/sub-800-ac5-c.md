@@ -34,7 +34,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [sub_800ACAC](../unknown/sub-800-acac)
+- [sub_800ACAC](sub-800-acac)
 
 ## Applies To
 

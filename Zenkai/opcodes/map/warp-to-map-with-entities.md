@@ -49,8 +49,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [WarpToMapNoEntities](../map/warp-to-map-no-entities)
-- [LoadMapWithEntities](../map/load-map-with-entities)
+- [WarpToMapNoEntities](warp-to-map-no-entities)
+- [LoadMapWithEntities](load-map-with-entities)
 
 ## Applies To
 

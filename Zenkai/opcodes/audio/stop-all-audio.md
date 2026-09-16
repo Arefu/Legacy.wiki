@@ -22,7 +22,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [StopAudio](../audio/stop-audio)
+- [StopAudio](stop-audio)
 
 ## Applies To
 

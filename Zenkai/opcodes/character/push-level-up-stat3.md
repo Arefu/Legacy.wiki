@@ -24,8 +24,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [PushLevelUpStat1](../character/push-level-up-stat1)
-- [PushLevelUpStat2](../character/push-level-up-stat2)
+- [PushLevelUpStat1](push-level-up-stat1)
+- [PushLevelUpStat2](push-level-up-stat2)
 
 ## Applies To
 

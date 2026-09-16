@@ -29,7 +29,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [PlayAudio](../audio/play-audio)
+- [PlayAudio](play-audio)
 
 ## Applies To
 

@@ -24,8 +24,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [PushCurrentArea](../map/push-current-area)
-- [PushCurrentVariant](../map/push-current-variant)
+- [PushCurrentArea](push-current-area)
+- [PushCurrentVariant](push-current-variant)
 
 ## Applies To
 

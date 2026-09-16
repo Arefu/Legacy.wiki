@@ -39,7 +39,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [PickUpItem](../quest/pick-up-item)
+- [PickUpItem](pick-up-item)
 
 ## Applies To
 

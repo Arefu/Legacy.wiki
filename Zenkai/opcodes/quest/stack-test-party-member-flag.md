@@ -36,9 +36,9 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [StackSetPartyFlag](../quest/stack-set-party-flag)
-- [StackClearPartyFlag](../quest/stack-clear-party-flag)
-- [StackTestQuestFlag](../quest/stack-test-quest-flag)
+- [StackSetPartyFlag](stack-set-party-flag)
+- [StackClearPartyFlag](stack-clear-party-flag)
+- [StackTestQuestFlag](stack-test-quest-flag)
 
 ## Applies To
 

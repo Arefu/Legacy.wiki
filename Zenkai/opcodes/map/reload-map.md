@@ -22,8 +22,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [RestoreMap](../map/restore-map)
-- [SetMapRestoreFlag](../map/set-map-restore-flag)
+- [RestoreMap](restore-map)
+- [SetMapRestoreFlag](set-map-restore-flag)
 
 ## Applies To
 

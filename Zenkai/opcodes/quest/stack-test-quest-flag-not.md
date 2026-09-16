@@ -31,7 +31,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [StackTestQuestFlag](../quest/stack-test-quest-flag)
+- [StackTestQuestFlag](stack-test-quest-flag)
 
 ## Applies To
 

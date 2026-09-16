@@ -24,8 +24,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [PushGlobalVar1](../stack/push-global-var1)
-- [PushGlobalVar2](../stack/push-global-var2)
+- [PushGlobalVar1](push-global-var1)
+- [PushGlobalVar2](push-global-var2)
 
 ## Applies To
 

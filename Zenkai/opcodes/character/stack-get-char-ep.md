@@ -31,8 +31,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [SetCharEP](../character/set-char-ep)
-- [PushActiveCharEP](../character/push-active-char-ep)
+- [SetCharEP](set-char-ep)
+- [PushActiveCharEP](push-active-char-ep)
 
 ## Applies To
 

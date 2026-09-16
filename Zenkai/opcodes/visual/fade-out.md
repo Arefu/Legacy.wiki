@@ -31,9 +31,9 @@ From [Intro Sequence Script #1](https://github.com/Arefu/Legacy/wiki/Zenkai-Exam
 
 ## See Also
 
-- [FadeIn](../visual/fade-in)
-- [FadeToWhite](../visual/fade-to-white)
-- [FadeFromWhite](../visual/fade-from-white)
+- [FadeIn](fade-in)
+- [FadeToWhite](fade-to-white)
+- [FadeFromWhite](fade-from-white)
 
 ## Applies To
 

@@ -24,7 +24,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [SetCharacterTransformation](../character/set-character-transformation)
+- [SetCharacterTransformation](set-character-transformation)
 
 ## Applies To
 

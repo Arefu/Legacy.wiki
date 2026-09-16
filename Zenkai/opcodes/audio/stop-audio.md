@@ -29,8 +29,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [PlayAudio](../audio/play-audio)
-- [StopAllAudio](../audio/stop-all-audio)
+- [PlayAudio](play-audio)
+- [StopAllAudio](stop-all-audio)
 
 ## Applies To
 

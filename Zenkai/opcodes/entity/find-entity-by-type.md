@@ -31,7 +31,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [FindCharacterEntity](../entity/find-character-entity)
+- [FindCharacterEntity](find-character-entity)
 
 ## Applies To
 

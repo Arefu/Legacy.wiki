@@ -22,8 +22,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [SetEntityFollow](../entity/set-entity-follow)
-- [Deprecated_CharacterSpecialAttack](../character/deprecated-character-special-attack)
+- [SetEntityFollow](set-entity-follow)
+- [Deprecated_CharacterSpecialAttack](deprecated-character-special-attack)
 
 ## Applies To
 

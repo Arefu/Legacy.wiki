@@ -29,7 +29,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [DespawnCharacterAndRecordPosition](../entity/despawn-character-and-record-position)
+- [DespawnCharacterAndRecordPosition](despawn-character-and-record-position)
 
 ## Applies To
 

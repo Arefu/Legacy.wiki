@@ -22,7 +22,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [PlayMusic](../../Audio/PlayMusic)
+- [PlayMusic](PlayMusic)
 
 ## Applies To
 

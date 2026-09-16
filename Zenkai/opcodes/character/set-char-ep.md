@@ -34,8 +34,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [StackGetCharEP](../character/stack-get-char-ep)
-- [SetCharHP](../character/set-char-hp)
+- [StackGetCharEP](stack-get-char-ep)
+- [SetCharHP](set-char-hp)
 
 ## Applies To
 

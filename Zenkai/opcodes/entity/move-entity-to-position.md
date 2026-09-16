@@ -39,8 +39,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [SetEntityPosition](../entity/set-entity-position)
-- [SetEntityFacing](../entity/set-entity-facing)
+- [SetEntityPosition](set-entity-position)
+- [SetEntityFacing](set-entity-facing)
 
 ## Applies To
 

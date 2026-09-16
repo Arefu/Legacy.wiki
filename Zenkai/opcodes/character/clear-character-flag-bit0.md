@@ -29,7 +29,7 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [SetCharacterFlag_Bit0](../character/set-character-flag-bit0)
+- [SetCharacterFlag_Bit0](set-character-flag-bit0)
 
 ## Applies To
 

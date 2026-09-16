@@ -29,8 +29,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [RestoreMap](../map/restore-map)
-- [ReloadMap](../map/reload-map)
+- [RestoreMap](restore-map)
+- [ReloadMap](reload-map)
 
 ## Applies To
 
