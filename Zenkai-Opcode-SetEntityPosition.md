@@ -1,6 +1,6 @@
 # SetEntityPosition
 
-Directly sets an entity's position (a teleport, not a move-toward — see `MoveEntityToPosition` for the animated version).
+Directly sets an entity's position (a teleport, not a move-toward — see `WalkToPosition`/`FlyToPosition` for the animated versions).
 
 ## Syntax
 
@@ -24,7 +24,7 @@ New Y.
 
 ## Remarks
 
-Directly sets an entity's position (a teleport, not a move-toward — see `MoveEntityToPosition` for the animated version).
+Directly sets an entity's position (a teleport, not a move-toward — see `WalkToPosition`/`FlyToPosition` for the animated versions).
 
 ## Examples
 
@@ -40,7 +40,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 ## See Also
 
 - [PushEntityPosition](Zenkai-Opcode-PushEntityPosition)
-- [MoveEntityToPosition](Zenkai-Opcode-MoveEntityToPosition)
+- [WalkToPosition](Zenkai-Opcode-WalkToPosition)
+- [FlyToPosition](Zenkai-Opcode-FlyToPosition)
 
 ## Applies To
 

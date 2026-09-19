@@ -59,8 +59,8 @@ Confidence: **confirmed** (behavior verified against decompiled ASM and/or real 
 | 50 | 0x32 | [StopMusic](Zenkai-Opcode-StopMusic) | audio | confirmed |
 | 51 | 0x33 | [SpawnCharacterEntity](Zenkai-Opcode-SpawnCharacterEntity) | entity | confirmed |
 | 52 | 0x34 | [DespawnEntity](Zenkai-Opcode-DespawnEntity) | entity | confirmed |
-| 53 | 0x35 | [sub_8009D4A](Zenkai-Opcode-sub_8009D4A) | unknown | low |
-| 54 | 0x36 | [MoveEntityToPosition](Zenkai-Opcode-MoveEntityToPosition) | entity | confirmed |
+| 53 | 0x35 | [WalkToPosition](Zenkai-Opcode-WalkToPosition) | entity | confirmed |
+| 54 | 0x36 | [FlyToPosition](Zenkai-Opcode-FlyToPosition) | entity | confirmed |
 | 55 | 0x37 | [SetEntityFacing](Zenkai-Opcode-SetEntityFacing) | entity | confirmed |
 | 56 | 0x38 | [SetEntityFollow](Zenkai-Opcode-SetEntityFollow) | entity | confirmed |
 | 57 | 0x39 | [SetEntityAnimation](Zenkai-Opcode-SetEntityAnimation) | entity | confirmed |

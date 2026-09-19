@@ -34,7 +34,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [MoveEntityToPosition](Zenkai-Opcode-MoveEntityToPosition)
+- [WalkToPosition](Zenkai-Opcode-WalkToPosition)
+- [FlyToPosition](Zenkai-Opcode-FlyToPosition)
 
 ## Applies To
 

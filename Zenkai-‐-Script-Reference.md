@@ -63,7 +63,7 @@ High level game commands executed via the Step node.
 - [DespawnEntity](Zenkai-Opcode-DespawnEntity)
 - [FindCharacterEntity](Zenkai-Opcode-FindCharacterEntity)
 - [FindEntityByType](Zenkai-Opcode-FindEntityByType)
-- [MoveEntityToPosition](Zenkai-Opcode-MoveEntityToPosition)
+- [FlyToPosition](Zenkai-Opcode-FlyToPosition)
 - [PushEntityPosition](Zenkai-Opcode-PushEntityPosition)
 - [SetActiveEntity](Zenkai-Opcode-SetActiveEntity)
 - [SetEntityAnimation](Zenkai-Opcode-SetEntityAnimation)
@@ -72,6 +72,7 @@ High level game commands executed via the Step node.
 - [SetEntityPosition](Zenkai-Opcode-SetEntityPosition)
 - [SpawnItem](Zenkai-Opcode-SpawnItem)
 - [SpawnMapEntity](Zenkai-Opcode-SpawnMapEntity)
+- [WalkToPosition](Zenkai-Opcode-WalkToPosition)
 
 ### Items
 
@@ -151,7 +152,6 @@ High level game commands executed via the Step node.
 - [sub_8009B94](Zenkai-Opcode-sub_8009B94)
 - [sub_8009BBC](Zenkai-Opcode-sub_8009BBC)
 - sub_8009CC4
-- [sub_8009D4A](Zenkai-Opcode-sub_8009D4A)
 - [sub_800A044](Zenkai-Opcode-sub_800A044)
 - [sub_800A09A](Zenkai-Opcode-sub_800A09A)
 - [sub_800A44E](Zenkai-Opcode-sub_800A44E)
