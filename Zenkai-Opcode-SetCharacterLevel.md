@@ -22,6 +22,8 @@ New level.
 
 Directly sets a character's level (as opposed to `AddEXP`'s gradual leveling). Real ROM usage: the level-up transition script sets character 3 to level 6 — see the worked example below.
 
+Only levels up, not down. If `level` is <= the character's current level, this does nothing (no error). Also capped at 50.
+
 ## Examples
 
 From [Intro Sequence Script #2](https://github.com/Arefu/Legacy/wiki/Zenkai-Example-Scripts#intro-sequence-script-2):
