@@ -5,40 +5,40 @@ Sets a collision rectangle (blocking region) on the current map.
 ## Syntax
 
 ```cpp
-SetCollisionRect(x, y, w, h)
+SetCollisionRect(x1, y1, x2, y2)
 ```
 
 ## Parameters
 
-**x**  
+**x1**  
 `Integer`  
-Rect X.
+Left edge of the rectangle, in world pixels.
 
-**y**  
+**y1**  
 `Integer`  
-Rect Y.
+Top edge, in world pixels.
 
-**w**  
+**x2**  
 `Integer`  
-Rect width.
+Right edge, in world pixels.
 
-**h**  
+**y2**  
 `Integer`  
-Rect height.
+Bottom edge, in world pixels.
 
 ## Remarks
 
-Sets a collision rectangle (blocking region) on the current map. Exact argument count/order not exhaustively verified against disassembly this session — treat as best-effort based on naming and typical usage.
+Sets a collision rectangle (blocking region) on the current map. The four values are the rectangle's corners, not a width and height: every use in the game passes them that way (for example `SetCollisionRect(240, 352, 272, 384)`, followed by `RemoveRectFromMask2` with the same values).
 
 ## Examples
 
 Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ```cpp
-0x00, N           // PushByte(x)
-0x00, N           // PushByte(y)
-0x00, N           // PushByte(w)
-0x00, N           // PushByte(h)
+0x00, N           // PushByte(x1)
+0x00, N           // PushByte(y1)
+0x00, N           // PushByte(x2)
+0x00, N           // PushByte(y2)
 0x02, 0x47        // Step -> BytecodeVM_SetCollisionRect
 ```
 

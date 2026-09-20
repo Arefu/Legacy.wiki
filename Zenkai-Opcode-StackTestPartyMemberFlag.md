@@ -1,6 +1,10 @@
 # StackTestPartyMemberFlag
 
-Pops two values and calls `PartyState_TestQuestFlag(&g_PartyState, a, b)`, pushing the result.
+Pops two values in push order and calls `PartyState_TestMemberFlag(&g_PartyState, a, b)`, pushing the result.
+
+**CONFIRMED 2026-09-19** (disasm of `0x8009628`): argument order was previously unconfirmed, now settled — the first-pushed value (deeper on the stack) becomes `a`, the second/top-of-stack becomes `b`. There is no separate category selector: `PartyState_TestMemberFlag` brute-force scans all 68 entries of `g_PartyMemberFlagCategories` for a descriptor matching the exact `(a, b)` pair.
+
+Distinct from `StackTestStoryFlag` (opcode 19) — a completely different, single-id flag test against a different storage region. Despite once sharing similar "Quest"/"PartyFlag" names, these two systems never overlap; see the Quest Log page for which one actually drives the in-game Quest Log (story flags, not this one).
 
 ## Syntax
 
@@ -12,17 +16,15 @@ StackTestPartyMemberFlag(a, b)
 
 **a**  
 `Integer`  
-Not fully confirmed which of (a, b) is the member index vs. the flag id — see Remarks.
+First key part, pushed first (deeper on the stack).
 
 **b**  
 `Integer`  
-See above.
+Second key part, pushed last (top of stack).
 
 ## Remarks
 
 Pushes a boolean onto the VM stack.
-
-Pops two values and calls `PartyState_TestQuestFlag(&g_PartyState, a, b)`, pushing the result. Distinct from `StackTestQuestFlag` (a *global* flag test) — this tests a flag scoped to a specific party member. Argument order (member vs. flag) is not yet confirmed; check both orderings against a known in-game flag if you need this precisely.
 
 ## Examples
 
@@ -36,9 +38,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [StackSetPartyFlag](Zenkai-Opcode-StackSetPartyFlag)
-- [StackClearPartyFlag](Zenkai-Opcode-StackClearPartyFlag)
-- [StackTestQuestFlag](Zenkai-Opcode-StackTestQuestFlag)
+- [SetPartyMemberFlag](Zenkai-Opcode-SetPartyMemberFlag)
+- [StackTestStoryFlag](Zenkai-Opcode-StackTestStoryFlag)
 
 ## Applies To
 

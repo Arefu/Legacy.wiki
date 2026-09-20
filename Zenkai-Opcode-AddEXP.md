@@ -1,18 +1,14 @@
 # AddEXP
 
-Adds experience points to a character, potentially triggering a level-up.
+Adds experience points to the active party character, potentially triggering a level-up.
 
 ## Syntax
 
 ```cpp
-AddEXP(charIdx, amount)
+AddEXP(amount)
 ```
 
 ## Parameters
-
-**charIdx**  
-`Integer`  
-Character roster index.
 
 **amount**  
 `Integer`  
@@ -20,14 +16,13 @@ EXP amount to add.
 
 ## Remarks
 
-Adds experience points to a character, potentially triggering a level-up. Contrast with `SetCharacterLevel`'s direct level assignment.
+The EXP goes to the active party character (the one set by `SetActiveCharacter`). There is no character argument. The game's boss scripts call [FindPlayerEntity](Zenkai-Opcode-FindPlayerEntity) just before it, but that has no effect on who gets the EXP. Contrast with `SetCharacterLevel`'s direct level assignment.
 
 ## Examples
 
 Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ```cpp
-0x00, N           // PushByte(charIdx)
 0x00, N           // PushByte(amount)
 0x02, 0x8B        // Step -> BytecodeVM_AddEXP
 ```

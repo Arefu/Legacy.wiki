@@ -31,7 +31,6 @@ From [Intro Sequence Script #1](https://github.com/Arefu/Legacy/wiki/Zenkai-Exam
 
 ## See Also
 
-- [FadeIn](Zenkai-Opcode-FadeIn)
 - [FadeToWhite](Zenkai-Opcode-FadeToWhite)
 - [FadeFromWhite](Zenkai-Opcode-FadeFromWhite)
 

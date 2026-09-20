@@ -2,6 +2,8 @@ Some functions may not exist across all supported games — improvements and dep
 Check individual pages for game-specific notes before use.
 For help reading existing scripts from the ROM and decoding them back into these function names, see [Example Scripts](https://github.com/Arefu/Legacy/wiki/Zenkai-Example-Scripts).
 
+For a readability layer on top of raw opcode calls -- `var NAME = Call(...);` and `if (cond) { ... } else { ... }`, both compiling down to the exact same bytecode the game expects -- see [Variables and if/else](Zenkai-Vars-And-If).
+
 ## Node Types
 
 Controls how the VM reads and executes the script stream.
@@ -96,9 +98,13 @@ High level game commands executed via the Step node.
 
 ### Quest
 
-- [SetQuestFlag](Zenkai-Opcode-SetQuestFlag)
-- [StackTestQuestFlag](Zenkai-Opcode-StackTestQuestFlag)
-- [StackTestQuestFlagNot](Zenkai-Opcode-StackTestQuestFlagNot)
+- [SetStoryFlag](Zenkai-Opcode-SetStoryFlag)
+- [ClearStoryFlag](Zenkai-Opcode-ClearStoryFlag)
+- [StackTestStoryFlag](Zenkai-Opcode-StackTestStoryFlag)
+- [StackTestStoryFlagNot](Zenkai-Opcode-StackTestStoryFlagNot)
+- [SetPartyMemberFlag](Zenkai-Opcode-SetPartyMemberFlag) — NOT the quest log; see its page
+- [StackTestPartyMemberFlag](Zenkai-Opcode-StackTestPartyMemberFlag)
+- [PanCameraToPosition](Zenkai-Opcode-PanCameraToPosition)
 
 ### Stack
 
@@ -123,7 +129,7 @@ High level game commands executed via the Step node.
 
 - [DisableLayer](Zenkai-Opcode-DisableLayer)
 - [EnableLayer](Zenkai-Opcode-EnableLayer)
-- [FadeIn](Zenkai-Opcode-FadeIn)
+- [DrawBossHealthBar](Zenkai-Opcode-DrawBossHealthBar)
 - [FadeOut](Zenkai-Opcode-FadeOut)
 - [FadeFromWhite](Zenkai-Opcode-FadeFromWhite)
 - [FadeToWhite](Zenkai-Opcode-FadeToWhite)
@@ -145,53 +151,49 @@ High level game commands executed via the Step node.
 - sub_80093EE
 - sub_8009402
 - sub_8009416
-- sub_8009628
-- sub_8009710
-- sub_8009728
-- [sub_800977A](Zenkai-Opcode-sub_800977A)
-- [sub_8009B94](Zenkai-Opcode-sub_8009B94)
-- [sub_8009BBC](Zenkai-Opcode-sub_8009BBC)
+- [WhiteFadeOut](Zenkai-Opcode-WhiteFadeOut)
+- [WhiteFlash](Zenkai-Opcode-WhiteFlash)
 - sub_8009CC4
-- [sub_800A044](Zenkai-Opcode-sub_800A044)
-- [sub_800A09A](Zenkai-Opcode-sub_800A09A)
-- [sub_800A44E](Zenkai-Opcode-sub_800A44E)
-- [sub_800A622](Zenkai-Opcode-sub_800A622)
-- [sub_800A638](Zenkai-Opcode-sub_800A638)
-- [sub_8009688](Zenkai-Opcode-sub_8009688)
+- [EntityWaitFrames](Zenkai-Opcode-EntityWaitFrames)
+- [EntityWaitTouchPlayer](Zenkai-Opcode-EntityWaitTouchPlayer)
+- [SetEntityPositionInstant](Zenkai-Opcode-SetEntityPositionInstant)
+- [WaitForConfirmButton](Zenkai-Opcode-WaitForConfirmButton)
+- [WaitFramesSimple](Zenkai-Opcode-WaitFramesSimple)
+- [SetBgLayerPriority](Zenkai-Opcode-SetBgLayerPriority)
 - sub_800A9B6
 - sub_800AA10
 - sub_800AA34
 - sub_800AA58
 - sub_800AA7C
-- [sub_800AC00](Zenkai-Opcode-sub_800AC00)
-- [sub_8009D94](Zenkai-Opcode-sub_8009D94)
-- [sub_800AB44](Zenkai-Opcode-sub_800AB44)
+- [FindPlayerEntity](Zenkai-Opcode-FindPlayerEntity)
+- [WalkByOffset](Zenkai-Opcode-WalkByOffset)
+- [DrawBossHealthBarRange](Zenkai-Opcode-DrawBossHealthBarRange)
 - sub_800A9DA
-- [sub_800A49A](Zenkai-Opcode-sub_800A49A)
-- [sub_800A526](Zenkai-Opcode-sub_800A526)
-- [sub_800A572](Zenkai-Opcode-sub_800A572)
-- [sub_800A158](Zenkai-Opcode-sub_800A158)
-- [sub_800A210](Zenkai-Opcode-sub_800A210)
-- [sub_800A4DA](Zenkai-Opcode-sub_800A4DA)
+- [EntityStopMovement](Zenkai-Opcode-EntityStopMovement)
+- [EntitySetVelocity](Zenkai-Opcode-EntitySetVelocity)
+- [PlayDamageEffect](Zenkai-Opcode-PlayDamageEffect)
+- [NPCFireKiBlastAtEntity](Zenkai-Opcode-NPCFireKiBlastAtEntity)
+- [NPCFireKiBlast](Zenkai-Opcode-NPCFireKiBlast)
+- [SpawnDustCloud](Zenkai-Opcode-SpawnDustCloud)
 - [sub_800AC5C](Zenkai-Opcode-sub_800AC5C)
 - [sub_800ACAC](Zenkai-Opcode-sub_800ACAC)
 - [sub_800ACEA](Zenkai-Opcode-sub_800ACEA)
 - sub_800AAC6
-- [sub_800AE76](Zenkai-Opcode-sub_800AE76)
+- [PlaySFX](Zenkai-Opcode-PlaySFX)
 - sub_800AEB8
 - sub_800AEC8
-- [sub_800A850](Zenkai-Opcode-sub_800A850)
-- [sub_800A89E](Zenkai-Opcode-sub_800A89E)
+- [RemoveRectFromMask2](Zenkai-Opcode-RemoveRectFromMask2)
+- [AddRectToMask2](Zenkai-Opcode-AddRectToMask2)
 - sub_8009840
 - [sub_800AD3E](Zenkai-Opcode-sub_800AD3E)
-- [sub_800A004](Zenkai-Opcode-sub_800A004)
-- [sub_800AEF0](Zenkai-Opcode-sub_800AEF0)
-- [sub_800AF44](Zenkai-Opcode-sub_800AF44)
+- [SetEntityAnimationNoWait](Zenkai-Opcode-SetEntityAnimationNoWait)
+- [DrawSprite](Zenkai-Opcode-DrawSprite)
+- [PlayCredits](Zenkai-Opcode-PlayCredits)
 - sub_800AFC2
 - [sub_800AFD4](Zenkai-Opcode-sub_800AFD4)
-- [sub_800A276](Zenkai-Opcode-sub_800A276)
-- [sub_800A2C2](Zenkai-Opcode-sub_800A2C2)
-- [sub_800A346](Zenkai-Opcode-sub_800A346)
-- [sub_800A3A2](Zenkai-Opcode-sub_800A3A2)
-- [sub_8009F3C](Zenkai-Opcode-sub_8009F3C)
-- [sub_800A1B4](Zenkai-Opcode-sub_800A1B4)
+- [ScreenShake](Zenkai-Opcode-ScreenShake)
+- [FlashScreenColor](Zenkai-Opcode-FlashScreenColor)
+- [GlideToPosition](Zenkai-Opcode-GlideToPosition)
+- [NPCFireKamehameha](Zenkai-Opcode-NPCFireKamehameha)
+- [LockEntityPose](Zenkai-Opcode-LockEntityPose)
+- [NPCFireBigBangAtEntity](Zenkai-Opcode-NPCFireBigBangAtEntity)

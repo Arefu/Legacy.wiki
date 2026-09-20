@@ -134,16 +134,16 @@
   },
   {
     "index": 19,
-    "name": "StackTestQuestFlag",
+    "name": "StackTestStoryFlag",
     "category": "quest",
-    "file": "Zenkai-Opcode-StackTestQuestFlag.md",
+    "file": "Zenkai-Opcode-StackTestStoryFlag.md",
     "confidence": "confirmed"
   },
   {
     "index": 20,
-    "name": "StackTestQuestFlagNot",
+    "name": "StackTestStoryFlagNot",
     "category": "quest",
-    "file": "Zenkai-Opcode-StackTestQuestFlagNot.md",
+    "file": "Zenkai-Opcode-StackTestStoryFlagNot.md",
     "confidence": "confirmed"
   },
   {
@@ -165,7 +165,7 @@
     "name": "StackTestPartyMemberFlag",
     "category": "quest",
     "file": "Zenkai-Opcode-StackTestPartyMemberFlag.md",
-    "confidence": "medium"
+    "confidence": "confirmed"
   },
   {
     "index": 24,
@@ -190,16 +190,16 @@
   },
   {
     "index": 27,
-    "name": "StackSetPartyFlag",
+    "name": "SetStoryFlag",
     "category": "quest",
-    "file": "Zenkai-Opcode-StackSetPartyFlag.md",
+    "file": "Zenkai-Opcode-SetStoryFlag.md",
     "confidence": "confirmed"
   },
   {
     "index": 28,
-    "name": "StackClearPartyFlag",
+    "name": "ClearStoryFlag",
     "category": "quest",
-    "file": "Zenkai-Opcode-StackClearPartyFlag.md",
+    "file": "Zenkai-Opcode-ClearStoryFlag.md",
     "confidence": "confirmed"
   },
   {
@@ -218,10 +218,10 @@
   },
   {
     "index": 31,
-    "name": "sub_800977A",
-    "category": "unknown",
-    "file": "Zenkai-Opcode-sub_800977A.md",
-    "confidence": "low"
+    "name": "PanCameraToPosition",
+    "category": "camera",
+    "file": "Zenkai-Opcode-PanCameraToPosition.md",
+    "confidence": "confirmed"
   },
   {
     "index": 32,
@@ -302,16 +302,16 @@
   },
   {
     "index": 43,
-    "name": "sub_8009B94",
+    "name": "WhiteFadeOut",
     "category": "unknown",
-    "file": "Zenkai-Opcode-sub_8009B94.md",
+    "file": "Zenkai-Opcode-WhiteFadeOut.md",
     "confidence": "low"
   },
   {
     "index": 44,
-    "name": "sub_8009BBC",
+    "name": "WhiteFlash",
     "category": "unknown",
-    "file": "Zenkai-Opcode-sub_8009BBC.md",
+    "file": "Zenkai-Opcode-WhiteFlash.md",
     "confidence": "low"
   },
   {
@@ -365,16 +365,16 @@
   },
   {
     "index": 53,
-    "name": "sub_8009D4A",
-    "category": "unknown",
-    "file": "Zenkai-Opcode-sub_8009D4A.md",
-    "confidence": "low"
+    "name": "WalkToPosition",
+    "category": "entity",
+    "file": "Zenkai-Opcode-WalkToPosition.md",
+    "confidence": "confirmed"
   },
   {
     "index": 54,
-    "name": "MoveEntityToPosition",
+    "name": "FlyToPosition",
     "category": "entity",
-    "file": "Zenkai-Opcode-MoveEntityToPosition.md",
+    "file": "Zenkai-Opcode-FlyToPosition.md",
     "confidence": "confirmed"
   },
   {
@@ -400,9 +400,9 @@
   },
   {
     "index": 58,
-    "name": "sub_800A044",
+    "name": "EntityWaitFrames",
     "category": "unknown",
-    "file": "Zenkai-Opcode-sub_800A044.md",
+    "file": "Zenkai-Opcode-EntityWaitFrames.md",
     "confidence": "low"
   },
   {
@@ -414,9 +414,9 @@
   },
   {
     "index": 60,
-    "name": "sub_800A09A",
+    "name": "EntityWaitTouchPlayer",
     "category": "unknown",
-    "file": "Zenkai-Opcode-sub_800A09A.md",
+    "file": "Zenkai-Opcode-EntityWaitTouchPlayer.md",
     "confidence": "low"
   },
   {
@@ -428,9 +428,9 @@
   },
   {
     "index": 62,
-    "name": "sub_800A44E",
+    "name": "SetEntityPositionInstant",
     "category": "unknown",
-    "file": "Zenkai-Opcode-sub_800A44E.md",
+    "file": "Zenkai-Opcode-SetEntityPositionInstant.md",
     "confidence": "low"
   },
   {
@@ -463,16 +463,16 @@
   },
   {
     "index": 67,
-    "name": "sub_800A622",
+    "name": "WaitForConfirmButton",
     "category": "unknown",
-    "file": "Zenkai-Opcode-sub_800A622.md",
+    "file": "Zenkai-Opcode-WaitForConfirmButton.md",
     "confidence": "low"
   },
   {
     "index": 68,
-    "name": "sub_800A638",
+    "name": "WaitFramesSimple",
     "category": "unknown",
-    "file": "Zenkai-Opcode-sub_800A638.md",
+    "file": "Zenkai-Opcode-WaitFramesSimple.md",
     "confidence": "low"
   },
   {
@@ -540,9 +540,9 @@
   },
   {
     "index": 78,
-    "name": "sub_8009688",
+    "name": "SetBgLayerPriority",
     "category": "unknown",
-    "file": "Zenkai-Opcode-sub_8009688.md",
+    "file": "Zenkai-Opcode-SetBgLayerPriority.md",
     "confidence": "low"
   },
   {
@@ -589,10 +589,10 @@
   },
   {
     "index": 85,
-    "name": "FadeIn",
-    "category": "visual",
-    "file": "Zenkai-Opcode-FadeIn.md",
-    "confidence": "confirmed"
+    "name": "DrawBossHealthBar",
+    "category": "entity",
+    "file": "Zenkai-Opcode-DrawBossHealthBar.md",
+    "confidence": "medium"
   },
   {
     "index": 86,
@@ -610,24 +610,24 @@
   },
   {
     "index": 88,
-    "name": "sub_800AC00",
-    "category": "unknown",
-    "file": "Zenkai-Opcode-sub_800AC00.md",
-    "confidence": "low"
+    "name": "FindPlayerEntity",
+    "category": "entity",
+    "file": "Zenkai-Opcode-FindPlayerEntity.md",
+    "confidence": "medium"
   },
   {
     "index": 89,
-    "name": "sub_8009D94",
-    "category": "unknown",
-    "file": "Zenkai-Opcode-sub_8009D94.md",
-    "confidence": "low"
+    "name": "WalkByOffset",
+    "category": "entity",
+    "file": "Zenkai-Opcode-WalkByOffset.md",
+    "confidence": "confirmed"
   },
   {
     "index": 90,
-    "name": "sub_800AB44",
-    "category": "unknown",
-    "file": "Zenkai-Opcode-sub_800AB44.md",
-    "confidence": "low"
+    "name": "DrawBossHealthBarRange",
+    "category": "entity",
+    "file": "Zenkai-Opcode-DrawBossHealthBarRange.md",
+    "confidence": "medium"
   },
   {
     "index": 91,
@@ -638,31 +638,31 @@
   },
   {
     "index": 93,
-    "name": "sub_800A49A",
+    "name": "EntityStopMovement",
     "category": "unknown",
-    "file": "Zenkai-Opcode-sub_800A49A.md",
+    "file": "Zenkai-Opcode-EntityStopMovement.md",
     "confidence": "low"
   },
   {
     "index": 94,
-    "name": "sub_800A526",
+    "name": "EntitySetVelocity",
     "category": "unknown",
-    "file": "Zenkai-Opcode-sub_800A526.md",
+    "file": "Zenkai-Opcode-EntitySetVelocity.md",
     "confidence": "low"
   },
   {
     "index": 95,
-    "name": "sub_800A572",
-    "category": "unknown",
-    "file": "Zenkai-Opcode-sub_800A572.md",
-    "confidence": "low"
+    "name": "PlayDamageEffect",
+    "category": "entity",
+    "file": "Zenkai-Opcode-PlayDamageEffect.md",
+    "confidence": "medium"
   },
   {
     "index": 96,
-    "name": "sub_800A158",
-    "category": "unknown",
-    "file": "Zenkai-Opcode-sub_800A158.md",
-    "confidence": "low"
+    "name": "NPCFireKiBlastAtEntity",
+    "category": "entity",
+    "file": "Zenkai-Opcode-NPCFireKiBlastAtEntity.md",
+    "confidence": "medium"
   },
   {
     "index": 97,
@@ -680,17 +680,17 @@
   },
   {
     "index": 99,
-    "name": "sub_800A210",
-    "category": "unknown",
-    "file": "Zenkai-Opcode-sub_800A210.md",
-    "confidence": "low"
+    "name": "NPCFireKiBlast",
+    "category": "entity",
+    "file": "Zenkai-Opcode-NPCFireKiBlast.md",
+    "confidence": "confirmed"
   },
   {
     "index": 100,
-    "name": "sub_800A4DA",
-    "category": "unknown",
-    "file": "Zenkai-Opcode-sub_800A4DA.md",
-    "confidence": "low"
+    "name": "SpawnDustCloud",
+    "category": "entity",
+    "file": "Zenkai-Opcode-SpawnDustCloud.md",
+    "confidence": "confirmed"
   },
   {
     "index": 101,
@@ -771,10 +771,10 @@
   },
   {
     "index": 112,
-    "name": "sub_800AE76",
-    "category": "unknown",
-    "file": "Zenkai-Opcode-sub_800AE76.md",
-    "confidence": "low"
+    "name": "PlaySFX",
+    "category": "audio",
+    "file": "Zenkai-Opcode-PlaySFX.md",
+    "confidence": "medium"
   },
   {
     "index": 113,
@@ -788,7 +788,7 @@
     "name": "EnableDragonRadar",
     "category": "system",
     "file": "Zenkai-Opcode-EnableDragonRadar.md",
-    "confidence": "medium"
+    "confidence": "confirmed"
   },
   {
     "index": 115,
@@ -806,17 +806,17 @@
   },
   {
     "index": 117,
-    "name": "sub_800A850",
-    "category": "unknown",
-    "file": "Zenkai-Opcode-sub_800A850.md",
-    "confidence": "low"
+    "name": "RemoveRectFromMask2",
+    "category": "entity",
+    "file": "Zenkai-Opcode-RemoveRectFromMask2.md",
+    "confidence": "medium"
   },
   {
     "index": 118,
-    "name": "sub_800A89E",
-    "category": "unknown",
-    "file": "Zenkai-Opcode-sub_800A89E.md",
-    "confidence": "low"
+    "name": "AddRectToMask2",
+    "category": "entity",
+    "file": "Zenkai-Opcode-AddRectToMask2.md",
+    "confidence": "medium"
   },
   {
     "index": 119,
@@ -834,10 +834,10 @@
   },
   {
     "index": 121,
-    "name": "sub_800A004",
-    "category": "unknown",
-    "file": "Zenkai-Opcode-sub_800A004.md",
-    "confidence": "low"
+    "name": "SetEntityAnimationNoWait",
+    "category": "entity",
+    "file": "Zenkai-Opcode-SetEntityAnimationNoWait.md",
+    "confidence": "confirmed"
   },
   {
     "index": 122,
@@ -855,17 +855,17 @@
   },
   {
     "index": 124,
-    "name": "sub_800AEF0",
-    "category": "unknown",
-    "file": "Zenkai-Opcode-sub_800AEF0.md",
-    "confidence": "low"
+    "name": "DrawSprite",
+    "category": "entity",
+    "file": "Zenkai-Opcode-DrawSprite.md",
+    "confidence": "medium"
   },
   {
     "index": 125,
-    "name": "sub_800AF44",
-    "category": "unknown",
-    "file": "Zenkai-Opcode-sub_800AF44.md",
-    "confidence": "low"
+    "name": "PlayCredits",
+    "category": "system",
+    "file": "Zenkai-Opcode-PlayCredits.md",
+    "confidence": "confirmed"
   },
   {
     "index": 126,
@@ -883,9 +883,9 @@
   },
   {
     "index": 128,
-    "name": "SetQuestFlag",
+    "name": "SetPartyMemberFlag",
     "category": "quest",
-    "file": "Zenkai-Opcode-SetQuestFlag.md",
+    "file": "Zenkai-Opcode-SetPartyMemberFlag.md",
     "confidence": "confirmed"
   },
   {
@@ -925,31 +925,31 @@
   },
   {
     "index": 134,
-    "name": "sub_800A276",
+    "name": "ScreenShake",
     "category": "unknown",
-    "file": "Zenkai-Opcode-sub_800A276.md",
+    "file": "Zenkai-Opcode-ScreenShake.md",
     "confidence": "low"
   },
   {
     "index": 135,
-    "name": "sub_800A2C2",
-    "category": "unknown",
-    "file": "Zenkai-Opcode-sub_800A2C2.md",
-    "confidence": "low"
+    "name": "FlashScreenColor",
+    "category": "visual",
+    "file": "Zenkai-Opcode-FlashScreenColor.md",
+    "confidence": "confirmed"
   },
   {
     "index": 136,
-    "name": "sub_800A346",
-    "category": "unknown",
-    "file": "Zenkai-Opcode-sub_800A346.md",
-    "confidence": "low"
+    "name": "GlideToPosition",
+    "category": "entity",
+    "file": "Zenkai-Opcode-GlideToPosition.md",
+    "confidence": "confirmed"
   },
   {
     "index": 137,
-    "name": "sub_800A3A2",
-    "category": "unknown",
-    "file": "Zenkai-Opcode-sub_800A3A2.md",
-    "confidence": "low"
+    "name": "NPCFireKamehameha",
+    "category": "entity",
+    "file": "Zenkai-Opcode-NPCFireKamehameha.md",
+    "confidence": "confirmed"
   },
   {
     "index": 138,
@@ -967,10 +967,10 @@
   },
   {
     "index": 140,
-    "name": "sub_8009F3C",
-    "category": "unknown",
-    "file": "Zenkai-Opcode-sub_8009F3C.md",
-    "confidence": "low"
+    "name": "LockEntityPose",
+    "category": "entity",
+    "file": "Zenkai-Opcode-LockEntityPose.md",
+    "confidence": "medium"
   },
   {
     "index": 141,
@@ -981,10 +981,10 @@
   },
   {
     "index": 142,
-    "name": "sub_800A1B4",
-    "category": "unknown",
-    "file": "Zenkai-Opcode-sub_800A1B4.md",
-    "confidence": "low"
+    "name": "NPCFireBigBangAtEntity",
+    "category": "entity",
+    "file": "Zenkai-Opcode-NPCFireBigBangAtEntity.md",
+    "confidence": "medium"
   },
   {
     "index": 143,

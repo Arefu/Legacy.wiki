@@ -30,7 +30,6 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 ## See Also
 
 - [FadeToWhite](Zenkai-Opcode-FadeToWhite)
-- [FadeIn](Zenkai-Opcode-FadeIn)
 
 ## Applies To
 

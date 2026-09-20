@@ -54,7 +54,7 @@ play a sound:
 
 ```cpp
 0x00, 0x05        // PushByte(5)             -- quest flag id
-0x02, 0x13        // Step -> StackTestQuestFlag
+0x02, 0x13        // Step -> StackTestStoryFlag
 0x13, 0x04        // JumpIfFalse +4           -- skip the next 4 bytes if flag not set
 0x00, 0x07        // PushByte(7)              -- sound id
 0x02, 0x2E        // Step -> PlayAudio
@@ -73,7 +73,7 @@ pass; shown to illustrate the branch direction only):
 
 - [Main Dispatch Table](Zenkai-VM-Dispatch-Table)
 - [Opcode Table](Zenkai-VM-Opcode-Table)
-- [StackTestQuestFlag](Zenkai-Opcode-StackTestQuestFlag)
+- [StackTestStoryFlag](Zenkai-Opcode-StackTestStoryFlag)
 
 ## Applies To
 

@@ -20,7 +20,7 @@ Animation id.
 
 ## Remarks
 
-Sets an entity's current animation.
+Sets an entity's current animation and holds that entity's command queue until the animation has finished. [SetEntityAnimationNoWait](Zenkai-Opcode-SetEntityAnimationNoWait) starts it without waiting.
 
 ## Examples
 
@@ -34,7 +34,8 @@ Minimal illustrative encoding (synthetic, not from a real ROM script):
 
 ## See Also
 
-- [sub_800A09A](Zenkai-Opcode-sub_800A09A)
+- [EntityWaitTouchPlayer](Zenkai-Opcode-EntityWaitTouchPlayer)
+- [SetEntityAnimationNoWait](Zenkai-Opcode-SetEntityAnimationNoWait)
 
 ## Applies To
 
