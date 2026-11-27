@@ -1,6 +1,6 @@
 # SetEntityFacing
 
-Sets an entity's facing direction.
+Sets an entity's facing direction: 0 = down, 1 = up, 2 = left, 3 = right.
 
 ## Syntax
 
@@ -16,11 +16,11 @@ Entity to update.
 
 **direction**  
 `Integer`  
-Facing direction.
+0 = down, 1 = up, 2 = left, 3 = right.
 
 ## Remarks
 
-Sets an entity's facing direction.
+Sets an entity's facing direction: 0 = down, 1 = up, 2 = left, 3 = right. Triggers that need the player to face a way before pressing A check the same value.
 
 ## Examples
 
